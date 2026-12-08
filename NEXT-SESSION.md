@@ -22,7 +22,13 @@ thumbnails saved locally; audience age/gender/country suggests the Instagram Gra
 Saved copy (scratch, may be cleared): `C:\Temp\claude\s\454631524509\scratchpad\lio\`.
 - Decided by the user: main accounts only, per channel, numbers matter, design follows this site
   (not the reference's look). Instagram main = `@ramz_td.ai` (user: "테스트가 아니야 이게 메인임");
-  the SNS pane was asked to fix its ledger State (`test`).
+  the SNS pane set RZ-IG to `running` (f40a551e7).
+- Channels (user 2026-12-09: "포트폴리오는 ramz_td.ai 인스타만 넣으면 될듯", then X `@ramztd`, Threads
+  `@ramg_td`, one TikTok): Instagram `@ramz_td.ai`, X `@ramztd`, Threads `@ramg_td`, TikTok `ramgtd_`;
+  not `@ramgtd.ai` (zombie lane). One video = one card: the same video goes to several channels
+  ("중복되서 올릴 필요가 없어서 교통정리가 필요"), so group by POSTING-LEDGER V-id with its P-id posts
+  and per-channel views; no separate file upload to the site. Open: YouTube `@ramz_ai_short` was
+  left out of the user's list (largest numbers so far) - asked whether to add it.
 - Proposed, not yet OKed: same repo, a separate brand screen (e.g. `/studio`) with its own header,
   optional own domain; numbers by widening `projects/ai-video-hustle/scripts/cep_views.py` into a
   daily feed (needs the user's OK for a new scheduled task); playback via official embeds, not CDN
