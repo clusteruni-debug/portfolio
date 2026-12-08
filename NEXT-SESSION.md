@@ -11,6 +11,28 @@ latest commit, verified procedures) lives in `memory/reference/reference_project
   repo). Read it before touching `src/lib/tiptap.ts` or `src/lib/articles.ts`.
 - Earlier handoff blocks (2026-08-09): `docs/handoff/archive/NEXT-SESSION-2026-08.md`.
 
+## 2026-12-09: creator storefront for brands (proposal, nothing built)
+
+User asked to tidy the site like https://liorasolveil.com/#/liora/series (an AI video creator's
+brand-facing page: per-channel stats, works sorted by views with tool badges, series with a cast
+row, ad work, media kit, contact button). Teardown of that site: GitHub Pages, three static files,
+one `data/feed.json` rebuilt daily (310 items); playback hot-links the Instagram CDN (signed URLs
+that expire ~1.5 days after each refresh) and `video.twimg.com` with `referrer: no-referrer`;
+thumbnails saved locally; audience age/gender/country suggests the Instagram Graph API [UNCERTAIN].
+Saved copy (scratch, may be cleared): `C:\Temp\claude\s\454631524509\scratchpad\lio\`.
+- Decided by the user: main accounts only, per channel, numbers matter, design follows this site
+  (not the reference's look). Instagram main = `@ramz_td.ai` (user: "테스트가 아니야 이게 메인임");
+  the SNS pane was asked to fix its ledger State (`test`).
+- Proposed, not yet OKed: same repo, a separate brand screen (e.g. `/studio`) with its own header,
+  optional own domain; numbers by widening `projects/ai-video-hustle/scripts/cep_views.py` into a
+  daily feed (needs the user's OK for a new scheduled task); playback via official embeds, not CDN
+  hot-links; mock-up first (ADR-051).
+- Open: X `@ramztd`, TikTok `ramgtd_`, YouTube `@ramz_ai_short` are listed as main but only Instagram
+  was confirmed; Facebook Page and Threads undecided; own domain or not.
+- Numbers read 2026-12-09 (signed out): X `@ramztd` 8,078 followers (fxtwitter); YouTube
+  `@ramz_ai_short` 2,470 subscribers, 24 Shorts, 696,337 views in total, top 370,000 (yt-dlp).
+  TikTok profile read failed in yt-dlp (needs per-video URLs, as cep_views does); Instagram not read.
+
 ## 2026-10-17: projects page
 
 Added `/projects` ("만든 것", nav item after 소개) for a hackathon application that needed
