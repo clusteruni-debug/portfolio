@@ -27,8 +27,12 @@ Saved copy (scratch, may be cleared): `C:\Temp\claude\s\454631524509\scratchpad\
   `@ramg_td`, one TikTok): Instagram `@ramz_td.ai`, X `@ramztd`, Threads `@ramg_td`, TikTok `ramgtd_`;
   not `@ramgtd.ai` (zombie lane). One video = one card: the same video goes to several channels
   ("중복되서 올릴 필요가 없어서 교통정리가 필요"), so group by POSTING-LEDGER V-id with its P-id posts
-  and per-channel views; no separate file upload to the site. Open: YouTube `@ramz_ai_short` was
-  left out of the user's list (largest numbers so far) - asked whether to add it.
+  and per-channel views; no separate file upload to the site. YouTube `@ramz_ai_short` added
+  (user 2026-12-09: "ramz_ai_short도 넣어줘") - five channels.
+- Numbers wait on the SNS pane (inbox note `memory/state/pane-inbox/sns/*-from-portfolio.md`, topic
+  numbers-refresh): Instagram reads stopped at 12-01, Threads at 11-19/20; the user asked SNS to refresh
+  the five channels and keep a per-account status table (followers, posts, total and 30-day views, top
+  video, ledger State, read date). Build the mock-up from that table, not from the 12-01 reads.
 - Proposed, not yet OKed: same repo, a separate brand screen (e.g. `/studio`) with its own header,
   optional own domain; numbers by widening `projects/ai-video-hustle/scripts/cep_views.py` into a
   daily feed (needs the user's OK for a new scheduled task); playback via official embeds, not CDN
