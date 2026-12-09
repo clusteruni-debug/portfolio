@@ -27,6 +27,9 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
+  // /studio is a brand-facing screen with its own header (src/components/studio).
+  if (pathname.startsWith('/studio')) return null
+
   return (
     <motion.header
       initial={{ y: -80 }}

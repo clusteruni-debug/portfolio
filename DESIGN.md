@@ -4,6 +4,19 @@
 > Persona: product-landing + editorial — "observer / documenter"
 > Stack: Next.js 16 + React 19 + Tailwind v4 + Framer Motion + TipTap + Supabase
 
+## Brand storefront /studio (2026-12-09)
+
+`/studio` is a brand-facing screen for AI short dramas, built from three approved Design-canvas
+mock-ups combined by the user (`docs/storefront-mockups/project/*.dc.html`): A numbers first
+(`/studio`: total views, work count, best video, five channel cards, works by views with
+인기순/최신순), B per channel (`/studio/[channel]`: handle, views, followers where known, works by
+that channel's views) and C series shelves (`/studio/series`). The blog header is hidden on these
+routes; the page carries its own header (name, one line, 광고 문의). The 광고 작업 and 미디어킷
+tabs and the 미디어킷 button stay hidden until they have content. Frames sit on a black matte,
+contained; a work without a frame shows its title on the matte. Unknown follower counts show "—"
+or nothing, never an estimate, and every page keeps the as-of date and the 48-hour-read note.
+Data: `src/data/studio-works.json` via `scripts/build-studio-data.py`.
+
 ## Projects page (2026-10-17)
 
 `/projects` ("만든 것") restores the project showcase removed in the 2026-03 redesign

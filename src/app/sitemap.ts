@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getAllStories, getArticlesByTag } from '@/lib/articles'
 import { videos } from '@/lib/videos'
+import { channelSlugs } from '@/lib/studio'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
@@ -14,6 +15,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/stories`, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/videos`, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/thoughts`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/studio`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/studio/series`, changeFrequency: 'weekly', priority: 0.7 },
+    ...channelSlugs.map((slug) => ({ url: `${baseUrl}/studio/${slug}`, changeFrequency: 'weekly' as const, priority: 0.6 })),
   ]
 
   const [stories, thoughts] = await Promise.all([

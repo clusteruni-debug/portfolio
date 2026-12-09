@@ -40,6 +40,9 @@ Vercel (auto-deploy on push)
 /thoughts           → ISR 60s (thought listing, merges portfolio:thought + portfolio:blog)
 /thoughts/[id]      → Dynamic ISR 60s (individual thought piece)
 /blog/*             → Redirect to /thoughts/* (SEO continuity)
+/studio             → Static brand storefront (numbers, channels, works); no blog header
+/studio/[channel]   → Static per channel (instagram, youtube, x, threads, tiktok)
+/studio/series      → Static series shelves
 POST /api/revalidate → Secret-protected on-demand path revalidation
 ```
 
