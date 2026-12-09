@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>A 숫자 먼저</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#1c1917}
+a{color:#fbbf24;text-decoration:none}a:hover{color:#fcd34d}
+h1,h2,h3,.num{font-family:Inter,'Noto Sans KR',sans-serif}
+</style>
+</helmet>
+<div style="background: #1c1917; color: #fafaf9; font-family: 'Noto Sans KR', sans-serif; min-height: 100%;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 80px; display: flex; flex-direction: column; gap: 40px;">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid #44403c;">
+<div style="display: flex; align-items: center; gap: 16px;">
+<div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 50%; background: #292524; border: 1px solid #44403c; display: flex; align-items: center; justify-content: center; color: #fbbf24; font-weight: 700; font-size: 22px;">람</div>
+<div>
+<h1 style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.01em;">람쥐썬더</h1>
+<p style="margin: 4px 0 0; font-size: 15px; color: #a8a29e;">AI 숏드라마를 만드는 크리에이터 · 염력 소녀 실사 참교육, 국밥집 알바</p>
+</div>
+</div>
+<nav aria-label="문의" style="display: flex; gap: 10px;">
+<a href="#kit" style="padding: 11px 18px; border: 1px solid #44403c; border-radius: 999px; color: #fafaf9; font-size: 15px;">미디어킷</a>
+<a href="#contact" style="padding: 11px 18px; border-radius: 999px; background: #fbbf24; color: #1c1917; font-size: 15px; font-weight: 700;">광고 문의</a>
+</nav>
+</header>
+
+<section aria-label="전체 숫자" style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px;">
+<div>
+<p style="margin: 0 0 6px; font-size: 15px; color: #a8a29e;">다섯 채널 누적 조회수</p>
+<p class="num" style="margin: 0; font-size: 72px; font-weight: 700; line-height: 1; letter-spacing: -0.03em;">688<span style="font-size: 40px;">만</span></p>
+</div>
+<div>
+<p style="margin: 0 0 6px; font-size: 15px; color: #a8a29e;">작품</p>
+<p class="num" style="margin: 0; font-size: 40px; font-weight: 700; line-height: 1;">128<span style="font-size: 22px;">편</span></p>
+</div>
+<div>
+<p style="margin: 0 0 6px; font-size: 15px; color: #a8a29e;">한 편 최고</p>
+<p class="num" style="margin: 0; font-size: 40px; font-weight: 700; line-height: 1;">257<span style="font-size: 22px;">만</span></p>
+</div>
+<p style="margin: 0 0 4px; font-size: 14px; color: #a8a29e; flex: 1 1 260px;">영화관 민폐 참교육 한 편이 인스타그램에서 256만 회. 2026년 12월 9일 기준, 일부 채널은 게시 48시간 값.</p>
+</section>
+
+<section aria-label="채널" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px;">
+<sc-for list="{{channels}}" as="c" hint-placeholder-count="5">
+<a href="#ch" style="display: flex; flex-direction: column; gap: 10px; padding: 20px; background: #292524; border: 1px solid #44403c; border-radius: 14px; color: #fafaf9;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px;">
+<span style="font-size: 16px; font-weight: 700;">{{c.name}}</span>
+<span style="font-size: 13px; color: #a8a29e;">{{c.handle}}</span>
+</div>
+<span class="num" style="font-size: 32px; font-weight: 700; line-height: 1.1;">{{c.views}}</span>
+<span style="font-size: 13px; color: #a8a29e;">누적 조회 · {{c.followers}}</span>
+<span style="font-size: 13px; color: #d6d3d1; border-top: 1px solid #44403c; padding-top: 10px;">대표작 {{c.top}}</span>
+</a>
+</sc-for>
+</section>
+
+<nav aria-label="보기" style="display: flex; gap: 28px; border-bottom: 1px solid #44403c; font-size: 16px;">
+<a href="#works" style="padding: 12px 0; color: #fafaf9; font-weight: 700; border-bottom: 2px solid #fbbf24;">작품</a>
+<a href="#series" style="padding: 12px 0; color: #a8a29e;">시리즈</a>
+<a href="#ads" style="padding: 12px 0; color: #a8a29e;">광고 작업</a>
+<a href="#kit" style="padding: 12px 0; color: #a8a29e;">미디어킷</a>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: -20px;">
+<span style="padding: 8px 14px; border-radius: 999px; background: #fafaf9; color: #1c1917; font-size: 14px; font-weight: 700;">인기순</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #44403c; color: #d6d3d1; font-size: 14px;">최신순</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #44403c; color: #d6d3d1; font-size: 14px;">이번 주 인기</span>
+</div>
+
+<section aria-label="작품" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 32px 24px; margin-top: -16px;">
+<sc-for list="{{works}}" as="w" hint-placeholder-count="12">
+<article style="display: flex; flex-direction: column; gap: 10px;">
+<div style="position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden;">
+<img src="{{w.img}}" alt="{{w.title}} 장면" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+<span class="num" style="position: absolute; left: 10px; top: 10px; padding: 3px 8px; border-radius: 6px; background: rgba(28,25,23,.85); font-size: 13px; font-weight: 700;">{{w.rank}}</span>
+<span style="position: absolute; right: 10px; bottom: 10px; padding: 3px 8px; border-radius: 6px; background: rgba(28,25,23,.85); font-size: 12px; color: #d6d3d1;">{{w.tool}}</span>
+</div>
+<span style="font-size: 13px; color: #fbbf24;">{{w.series}}</span>
+<h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.4;">{{w.title}}</h3>
+<p style="margin: 0; display: flex; align-items: baseline; gap: 8px;"><span class="num" style="font-size: 20px; font-weight: 700;">{{w.total}}</span><span style="font-size: 13px; color: #a8a29e;">{{w.split}}</span></p>
+</article>
+</sc-for>
+</section>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1720}}'>
+class Component extends DCLogic {
+renderVals() {
+const b = (id) => '/_blob/' + id;
+return {
+channels: [
+{ name: '인스타그램', handle: '@ramz_td.ai', views: '541.5만', followers: '팔로워 확인 중', top: '영화관 민폐 256.6만' },
+{ name: '유튜브', handle: '@ramz_ai_short', views: '71.1만', followers: '구독자 2,470', top: '국밥값 다시 만든 판 37.1만' },
+{ name: 'X', handle: '@ramztd', views: '42.9만', followers: '팔로워 8,078', top: '커피를 부은 대가 10.6만' },
+{ name: '스레드', handle: '@ramg_td', views: '27.6만', followers: '팔로워 확인 중', top: '시장 할머니 좌판 10.4만' },
+{ name: '틱톡', handle: 'ramgtd_', views: '5.2만', followers: '팔로워 확인 중', top: '벌레 1.3만' }
+],
+works: [
+{ rank: '1', img: b('fc0a8f9cbdb381e7abd7075c3de204e1'), series: '염력 소녀 실사 참교육 5화', title: '영화관 민폐', total: '257.4만', split: '인스타 256.6만 · 틱톡 4,279', tool: 'DomoAI' },
+{ rank: '2', img: b('8f804f1fc30b4887dff832972d2564f3'), series: '염력 소녀 실사 참교육 6화', title: '시장 할머니 좌판', total: '47.3만', split: '인스타 36.5만 · 스레드 10.4만', tool: 'DomoAI' },
+{ rank: '3', img: b('3d9da7bebe93d2bf6a1a26713899e5dd'), series: '염력 소녀 실사 참교육 4화', title: '지하철 쩍벌', total: '41.1만', split: '인스타 40.3만 · X 4,794', tool: 'DomoAI' },
+{ rank: '4', img: b('b381a6e8a2922d48caa6b102c7370d95'), series: '국밥집 알바 2화', title: '국밥값 다시 만든 판', total: '38.4만', split: '유튜브 37.1만 · 스레드 1.1만', tool: 'Newtake' },
+{ rank: '5', img: b('c4964f5d2693ed0784e3ccfaaf56c69f'), series: '국밥집 알바 7화', title: '회장님, 돌아가세요', total: '26.2만', split: '유튜브 25.1만 · 스레드 1.1만', tool: 'Newtake' },
+{ rank: '6', img: b('b68368835acb278123021b585dda78ec'), series: '염력 소녀 실사 참교육 7화', title: '빗속 배달 갑질', total: '18.4만', split: '인스타 18.0만 · X 3,400', tool: 'DomoAI' },
+{ rank: '7', img: b('1cefbf91cc38a3b6f9dadd2d5c7d0a6d'), series: '염력 소녀 실사 참교육 16화', title: '커피를 부은 대가', total: '17.4만', split: 'X 10.6만 · 인스타 6.8만', tool: 'DomoAI' },
+{ rank: '8', img: b('edfed91ab3408bf0ce804571c24391e4'), series: '염력 소녀 실사 참교육 9화', title: '미용실 갑질', total: '16.9만', split: '인스타 16.2만 · 틱톡 4,947', tool: 'DomoAI' },
+{ rank: '9', img: b('cc37b15aea6a61e19e8e87296e09ada3'), series: '염력 소녀 실사 참교육 3화', title: '고깃집 갑질', total: '16.3만', split: '인스타 15.9만 · X 3,060', tool: 'DomoAI' },
+{ rank: '10', img: b('9d7ffe91be9c45034917f3b66a87bfbf'), series: '저승사자 전학생 1화', title: '저승사자 전학생', total: '14.4만', split: '인스타 14.2만 · X 2,362', tool: 'Cuddler' },
+{ rank: '11', img: b('5292af03ef4b542d6797192b6f2e057d'), series: '저승사자 전학생 2화', title: '자리 배정', total: '13.7만', split: '인스타 13.5만 · X 1,507', tool: 'Cuddler' },
+{ rank: '12', img: b('e788e9444e9171a2e44e19f92c448fa2'), series: '염력 소녀 실사 참교육 11화', title: '찜질방 자리 뺏기', total: '11.1만', split: '인스타 9.9만 · 틱톡 7,921', tool: 'DomoAI' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

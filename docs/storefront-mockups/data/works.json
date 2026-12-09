@@ -1,0 +1,5156 @@
+{
+ "generated": "2026-12-09",
+ "note": "views are per-post reads at the dates given, not a single snapshot; total_views = sum of the five main channels (RZ-IG, X, TH, TT, YT). null = unknown.",
+ "channels": {
+  "RZ-IG": {
+   "account": "@ramz_td.ai",
+   "posts_counted": 52,
+   "posts_with_views": 48,
+   "views_sum": 5415264,
+   "top_video": {
+    "v_id": "V-167",
+    "title": "염력 소녀 실사 참교육 5화 「영화관 민폐」",
+    "views": 2565647
+   },
+   "oldest_read_date": "2026-11-08",
+   "newest_read_date": "2026-12-09",
+   "followers": null,
+   "followers_read": null
+  },
+  "X": {
+   "account": "@ramztd",
+   "posts_counted": 110,
+   "posts_with_views": 106,
+   "views_sum": 428512,
+   "top_video": {
+    "v_id": "V-219",
+    "title": "염력 소녀 실사 참교육 16화 「커피를 부은 대가」",
+    "views": 105534
+   },
+   "oldest_read_date": "2026-10-13",
+   "newest_read_date": "2026-12-08",
+   "followers": 8078,
+   "followers_read": "2026-12-09 signed out"
+  },
+  "TH": {
+   "account": "@ramg_td",
+   "posts_counted": 70,
+   "posts_with_views": 66,
+   "views_sum": 276413,
+   "top_video": {
+    "v_id": "V-172",
+    "title": "염력 소녀 실사 참교육 6화 「시장 할머니 좌판」",
+    "views": 104019
+   },
+   "oldest_read_date": "2026-11-08",
+   "newest_read_date": "2026-12-06",
+   "followers": null,
+   "followers_read": null
+  },
+  "TT": {
+   "account": "ramgtd_",
+   "posts_counted": 47,
+   "posts_with_views": 45,
+   "views_sum": 51706,
+   "top_video": {
+    "v_id": "V-179",
+    "title": "5화 벌레",
+    "views": 13000
+   },
+   "oldest_read_date": "2026-10-13",
+   "newest_read_date": "2026-12-09",
+   "followers": null,
+   "followers_read": null
+  },
+  "YT": {
+   "account": "@ramz_ai_short",
+   "posts_counted": 26,
+   "posts_with_views": 25,
+   "views_sum": 710640,
+   "top_video": {
+    "v_id": "V-163",
+    "title": "국밥값 다시 만든 판",
+    "views": 371291
+   },
+   "oldest_read_date": "2026-11-08",
+   "newest_read_date": "2026-12-09",
+   "followers": 2470,
+   "followers_read": "2026-12-09 signed out"
+  }
+ },
+ "fb_page_total_views_not_in_totals": 8557335,
+ "works": [
+  {
+   "v_id": "V-167",
+   "title": "염력 소녀 실사 참교육 5화 「영화관 민폐」",
+   "title_full": "염력 소녀 실사 참교육 5화 「영화관 민폐」 (실사, 가로 30.0 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 5,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · 30 s one take, 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-11",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-499",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DflUjQtODxW/",
+     "post_date": "2026-11-11 10:39",
+     "views": 2565647,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-498",
+     "url": "https://x.com/ramztd/status/2120328215009071121",
+     "post_date": "2026-11-11 10:30",
+     "views": 3711,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-461",
+     "url": "https://www.threads.com/@ramg_td/post/DftGr-_jFir",
+     "post_date": "2026-11-14 11:13",
+     "views": 131,
+     "read_date": "2026-11-20",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-668",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7712000096602213639",
+     "post_date": "2026-11-25 15:59",
+     "views": 4279,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-500",
+     "url": "https://www.facebook.com/reel/1364044665658552",
+     "views": 1978065,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 2573768,
+   "thumb": "thumbs/V-167.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep05-20261107/deliver/올릴_완성본/염력소녀참교육_5화_영화관민폐_완성본.mp4 @12.0s of 30.0s"
+  },
+  {
+   "v_id": "V-172",
+   "title": "염력 소녀 실사 참교육 6화 「시장 할머니 좌판」",
+   "title_full": "염력 소녀 실사 참교육 6화 「시장 할머니 좌판」 (실사, 가로 38.0 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 6,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · 30 s take + 8 s take, 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-12",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-501",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Dfn1NiazPlV/",
+     "post_date": "2026-11-12 10:03",
+     "views": 364597,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-509",
+     "url": "https://x.com/ramztd/status/2120740212842414099",
+     "post_date": "2026-11-12 13:47",
+     "views": 3211,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-462",
+     "url": "https://www.threads.com/@ramg_td/post/DfvrbfhDBkO",
+     "post_date": "2026-11-15 11:13",
+     "views": 104019,
+     "read_date": "2026-11-19",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-680",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7712410822907055367",
+     "post_date": "2026-11-26 18:33",
+     "views": 871,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-502",
+     "url": null,
+     "views": 3000,
+     "read_date": null
+    },
+    {
+     "post_id": "P-508",
+     "url": "https://www.facebook.com/reel/1137379182028384",
+     "views": 108471,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 472698,
+   "thumb": "thumbs/V-172.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep06-20261108/deliver/올릴_완성본/염력소녀참교육_6화_시장할머니좌판_완성본.mp4 @15.2s of 38.0s"
+  },
+  {
+   "v_id": "V-165",
+   "title": "염력 소녀 실사 참교육 4화 「지하철 쩍벌」",
+   "title_full": "염력 소녀 실사 참교육 4화 「지하철 쩍벌」 (실사, 가로 30.2 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 4,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · 30 s one take, 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-10",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-495",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DfiuzMZOxCu/",
+     "post_date": "2026-11-10 10:31",
+     "views": 403161,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-494",
+     "url": "https://x.com/ramztd/status/2119963116532539534",
+     "post_date": "2026-11-10 10:19",
+     "views": 4794,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-460",
+     "url": "https://www.threads.com/@ramg_td/post/DfqdpfDCZLS",
+     "post_date": "2026-11-13 10:35",
+     "views": 126,
+     "read_date": "2026-11-20",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-656",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7711518505379712263",
+     "post_date": "2026-11-24 08:50",
+     "views": 600,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-466",
+     "url": "https://www.youtube.com/shorts/ppNQP1RQuMI",
+     "post_date": "2026-11-13 10:47",
+     "views": 1904,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-496",
+     "url": "https://www.facebook.com/reel/1901813001229455",
+     "views": 670714,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 410585,
+   "thumb": "thumbs/V-165.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep04-20261107/deliver/올릴_완성본/염력소녀참교육_4화_지하철쩍벌_완성본.mp4 @12.1s of 30.2s"
+  },
+  {
+   "v_id": "V-163",
+   "title": "국밥값 다시 만든 판",
+   "title_full": "국밥값 다시 만든 판 (국밥집 알바 EP.02 remake, 실사 액션 72.9 s, 16:9 + 세로)",
+   "series": "국밥집 알바",
+   "episode": 2,
+   "tool": "Newtake",
+   "made_on": "Newtake MCP Seedance 2.5 (Draft 480p, Newtake Topaz 1080P upscale at the edit), BGM Eleven Music V3 on Newtake",
+   "first_post_date": "2026-11-08",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-497",
+     "url": "https://x.com/ramztd/status/2120042746648129912",
+     "post_date": "2026-11-10 15:35",
+     "views": 1248,
+     "read_date": "2026-11-17",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-439",
+     "url": "https://www.threads.com/@ramg_td/post/DfeT5SrFxeu",
+     "post_date": "2026-11-08 17:28",
+     "views": 11183,
+     "read_date": "2026-11-09",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-592",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7710434883675409682",
+     "post_date": "2026-11-21 15:30",
+     "views": 702,
+     "read_date": "2026-11-24",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-438",
+     "url": "https://www.youtube.com/shorts/cME1TlFFY3k",
+     "post_date": "2026-11-08 11:41",
+     "views": 371291,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-440",
+     "url": "https://www.facebook.com/reel/2649196418849167/",
+     "views": 23500,
+     "read_date": "2026-11-19"
+    }
+   ],
+   "total_views": 384424,
+   "thumb": "thumbs/V-163.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/newtake/gukbap-ep02-20261102/deliver/올릴_완성본/국밥집알바_2화_국밥값_완성본.mp4 @29.2s of 72.9s"
+  },
+  {
+   "v_id": "V-237",
+   "title": "회장님, 돌아가세요",
+   "title_full": "회장님, 돌아가세요 (국밥집 알바 EP.07 「회장님」, 실사 액션 96 s, 세로)",
+   "series": "국밥집 알바",
+   "episode": 7,
+   "tool": "Newtake",
+   "made_on": "Newtake MCP Seedance 2.5 720P (first cut v12 from the 720P takes, ep07_720p_first_cut.py) + Eleven Music V3 bed (ep07_mix_bgm.py); upload 1080x1920, 96.25 s (X/Threads file 96.375 s); credits: CREDIT-LEDGER I-214 rows",
+   "first_post_date": "2026-12-03",
+   "posts": [
+    {
+     "channel": "TH",
+     "post_id": "P-743",
+     "url": "https://www.threads.com/@ramg_td/post/Dggi_UejZ_P",
+     "post_date": "2026-12-04 10:41",
+     "views": 10645,
+     "read_date": "2026-12-06",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-738",
+     "url": "https://www.youtube.com/shorts/F5FOQxBe8pc",
+     "post_date": "2026-12-03 15:31",
+     "views": 251035,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 261680,
+   "thumb": "thumbs/V-237.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/newtake/gukbap-ep07-20261119/deliver/올릴_완성본/국밥집알바_7화_회장님_완성본.mp4 @38.5s of 96.2s"
+  },
+  {
+   "v_id": "V-180",
+   "title": "염력 소녀 실사 참교육 7화 「빗속 배달 갑질」",
+   "title_full": "염력 소녀 실사 참교육 7화 「빗속 배달 갑질」 (실사, 가로 30.5 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 7,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · one 30 s take (18 shots, mean 1.37 s), 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-13",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-514",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DfqeDGeuked/",
+     "post_date": "2026-11-13 10:39",
+     "views": 179828,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-513",
+     "url": "https://x.com/ramztd/status/2121053241274499388",
+     "post_date": "2026-11-13 10:31",
+     "views": 3400,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-552",
+     "url": "https://www.threads.com/@ramg_td/post/Df1Hn4nm4j8",
+     "post_date": "2026-11-17 13:55",
+     "views": 24,
+     "read_date": "2026-11-20",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-687",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7712759522305117448",
+     "post_date": "2026-11-27 17:06",
+     "views": 591,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-515",
+     "url": "https://www.facebook.com/reel/1630119602191636",
+     "views": 168306,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 183843,
+   "thumb": "thumbs/V-180.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep07-20261111-v2/rebuild-v8/deliver/올릴_완성본/염력소녀참교육_7화_빗속배달갑질_완성본.mp4 @12.2s of 30.5s"
+  },
+  {
+   "v_id": "V-219",
+   "title": "염력 소녀 실사 참교육 16화 「커피를 부은 대가」",
+   "title_full": "염력 소녀 실사 참교육 16화 「커피를 부은 대가」 (건달 복수편; 실사, 가로 54.9 s, 세로판 있음)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 16,
+   "tool": "Domo",
+   "made_on": "DomoAI Seedance 2.5 (23002) · 480p · four generations each restarted from the last frame of the one before: A v5c (post 618c548b), B v1 (e2cbb5b3), take 2 v1 (e26a4435), take 3 v3 (645b5e9e); joined in first_cut.py, KO/EN subtitles (4 lines), cool grade + 2.39 letterbox, Mixkit free track 「Epical Drums 01」 (no paid music; last hit on the HEIR's crash), Real-ESRGAN to 1920x1080, -14.0 LUFS; DomoAI logo and 람쥐썬더 mark in the top bar",
+   "first_post_date": "2026-11-24",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-658",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgHLL1suw0g/",
+     "post_date": "2026-11-24 14:11",
+     "views": 68201,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-703",
+     "url": "https://x.com/ramztd/status/2126655620065701899",
+     "post_date": "2026-11-28 21:33",
+     "views": 105534,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-677",
+     "url": "https://www.threads.com/@ramg_td/post/DgMtnSuDOSX",
+     "post_date": "2026-11-26 17:49",
+     "views": 75,
+     "read_date": "2026-11-28",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-659",
+     "url": "https://www.facebook.com/reel/2245364902723145",
+     "views": 92327,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 173810,
+   "thumb": "thumbs/V-219.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep16-20261123/deliver/올릴_완성본/염력소녀참교육_16화_커피를부은대가_완성본.mp4 @22.0s of 55.0s"
+  },
+  {
+   "v_id": "V-184",
+   "title": "염력 소녀 실사 참교육 9화 「미용실 갑질」",
+   "title_full": "염력 소녀 실사 참교육 9화 「미용실 갑질」 (실사, 가로 30.1 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 9,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · one 30 s take + three 4 s reference-mode inserts, edit to 30.00 s, KO/EN/JA subtitles burned, 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-15",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-528",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Dfv0rG9u4FS/",
+     "post_date": "2026-11-15 12:33",
+     "views": 162224,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-539",
+     "url": "https://x.com/ramztd/status/2122279481176113327",
+     "post_date": "2026-11-16 19:43",
+     "views": 2198,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-563",
+     "url": "https://www.threads.com/@ramg_td/post/Df57_yvjY4a",
+     "post_date": "2026-11-19 10:50",
+     "views": 85,
+     "read_date": "2026-11-20",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-713",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7713748629562936594",
+     "post_date": "2026-11-30 09:04",
+     "views": 4947,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-529",
+     "url": "https://www.facebook.com/reel/1713696860363630",
+     "views": 754844,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 169454,
+   "thumb": "thumbs/V-184.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep09-20261113/deliver/올릴_완성본/염력소녀참교육_9화_미용실갑질_완성본.mp4 @12.0s of 30.1s"
+  },
+  {
+   "v_id": "V-160",
+   "title": "염력 소녀 실사 참교육 3화 「고깃집 갑질」",
+   "title_full": "염력 소녀 실사 참교육 3화 「고깃집 갑질」 (실사, 가로 30.5 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 3,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · 30 s one take, 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-09",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-455",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DfgGpnYO69N/",
+     "post_date": "2026-11-09 10:02",
+     "views": 158935,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-469",
+     "url": "https://x.com/ramztd/status/2119593473015976323",
+     "post_date": "2026-11-09 09:50",
+     "views": 3060,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-459",
+     "url": "https://www.threads.com/@ramg_td/post/DfnzcpKAEmg",
+     "post_date": "2026-11-12 09:49",
+     "views": 144,
+     "read_date": "2026-11-20",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-650",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7711278759650888967",
+     "post_date": "2026-11-23 17:19",
+     "views": 765,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-456",
+     "url": "https://www.facebook.com/reel/1871645037617298",
+     "views": 262697,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 162904,
+   "thumb": "thumbs/V-160.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep03-20261106/deliver/올릴_완성본/염력소녀참교육_3화_고깃집갑질_완성본.mp4 @12.2s of 30.5s"
+  },
+  {
+   "v_id": "V-169",
+   "title": "저승사자 전학생 1화",
+   "title_full": "저승사자 전학생 1화 (실사 판타지 로맨스, 3층 노래방 간판·영혼 실, 16:9 20.0 s)",
+   "series": "저승사자 전학생",
+   "episode": 1,
+   "tool": "Cuddler",
+   "made_on": "Cuddler · Seedance 2.5 · 20 s one take",
+   "first_post_date": "2026-11-09",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-519",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DfvqlmmuYoI/",
+     "post_date": "2026-11-15 11:05",
+     "views": 141728,
+     "read_date": "2026-11-18",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-476",
+     "url": "https://x.com/ramztd/status/2119697399518314967",
+     "post_date": "2026-11-09 16:43",
+     "views": 2362,
+     "read_date": "2026-11-17",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-520",
+     "url": "https://www.facebook.com/reel/2281977332698694",
+     "views": 9118,
+     "read_date": "2026-11-18"
+    }
+   ],
+   "total_views": 144090,
+   "thumb": "thumbs/V-169.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/cuddler/reaper-transfer-20261107/deliver/올릴_완성본/저승사자 전학생 1화_완성본.mp4 @8.0s of 20.0s"
+  },
+  {
+   "v_id": "V-175",
+   "title": "저승사자 전학생 2화 「자리 배정」",
+   "title_full": "저승사자 전학생 2화 「자리 배정」 (실사 판타지 로맨스, 교실 천장 선풍기·시간 정지·손바닥 맞대기, 16:9 20.0 s)",
+   "series": "저승사자 전학생",
+   "episode": 2,
+   "tool": "Cuddler",
+   "made_on": "Cuddler · Seedance 2.5 · 20 s one take",
+   "first_post_date": "2026-11-14",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-536",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DfyvbRXujzz/",
+     "post_date": "2026-11-16 15:45",
+     "views": 135190,
+     "read_date": "2026-11-19",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-521",
+     "url": "https://x.com/ramztd/status/2121477782173843883",
+     "post_date": "2026-11-14 14:38",
+     "views": 1507,
+     "read_date": "2026-11-17",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-538",
+     "url": "https://www.facebook.com/reel/1690841999057754",
+     "views": 22183,
+     "read_date": "2026-11-19"
+    }
+   ],
+   "total_views": 136697,
+   "thumb": "thumbs/V-175.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/cuddler/reaper-transfer-20261107/ep02/deliver/올릴_완성본/저승사자 전학생 2화_완성본.mp4 @8.0s of 20.1s"
+  },
+  {
+   "v_id": "V-191",
+   "title": "염력 소녀 실사 참교육 11화 「찜질방 자리 뺏기」",
+   "title_full": "염력 소녀 실사 참교육 11화 「찜질방 자리 뺏기」 (실사, 가로 30.3 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 11,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · one 30 s take (26 shots written, 26 cuts measured, mean 1.11 s), KO/EN/JA subtitles burned, the take's own generated music (no bed added), 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-17",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-548",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Df1GNWIudL_/",
+     "post_date": "2026-11-17 13:42",
+     "views": 98608,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-599",
+     "url": "https://x.com/ramztd/status/2124117035374526707",
+     "post_date": "2026-11-21 21:25",
+     "views": 3369,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-600",
+     "url": "https://www.threads.com/@ramg_td/post/DgB4Jl8kf_-",
+     "post_date": "2026-11-22 12:50",
+     "views": 1500,
+     "read_date": "2026-11-25",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-733",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7714938867815664903",
+     "post_date": "2026-12-03 14:03",
+     "views": 7921,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-550",
+     "url": "https://www.facebook.com/reel/2569327900139278",
+     "views": 94859,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 111398,
+   "thumb": "thumbs/V-191.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep11-20261116/deliver/올릴_완성본/염력소녀참교육_11화_찜질방자리뺏기_완성본.mp4 @12.1s of 30.3s"
+  },
+  {
+   "v_id": "V-179",
+   "title": "5화 벌레",
+   "title_full": "5화 벌레 (국밥집 알바 EP.05, 실사 액션, 세로)",
+   "series": "국밥집 알바",
+   "episode": 5,
+   "tool": "Newtake",
+   "made_on": "Seedance 2.5 720P source; upload 1080x1920, 31.125 s; 2,668 cr existing runs; ChatGPT cover",
+   "first_post_date": "2026-11-15",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-684",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgOfMtUOLSU/",
+     "post_date": "2026-11-27 10:21",
+     "views": 79802,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-616",
+     "url": "https://x.com/ramztd/status/2124713485175275614",
+     "post_date": "2026-11-23 12:55",
+     "views": 1068,
+     "read_date": "2026-11-26",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-578",
+     "url": "https://www.threads.com/@ramg_td/post/Df_BlCCFTOY",
+     "post_date": "2026-11-21 10:15",
+     "views": 8400,
+     "read_date": "2026-11-25",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-591",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7710198640111209735",
+     "post_date": "2026-11-20 19:28",
+     "views": 13000,
+     "read_date": "2026-11-24",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-526",
+     "url": "https://www.youtube.com/shorts/5KCsb3Uo9h8",
+     "post_date": "2026-11-15 11:29",
+     "views": 4400,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-685",
+     "url": "https://www.facebook.com/reel/1168222819499493",
+     "views": 105644,
+     "read_date": "2026-12-03"
+    }
+   ],
+   "total_views": 106670,
+   "thumb": "thumbs/V-179.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/newtake/gukbap-ep05-20261108/deliver/올릴_완성본/국밥집알바_5화_벌레_완성본.mp4 @12.5s of 31.1s"
+  },
+  {
+   "v_id": "V-200",
+   "title": "염력 소녀 실사 참교육 12화 「국밥집 무릎 갑질」",
+   "title_full": "염력 소녀 실사 참교육 12화 「국밥집 무릎 갑질」 (실사, 가로 31.3 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 12,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · one 30 s take (25 shots written, 32 cuts measured, mean 0.91 s), KO/EN/JA subtitles burned, the take's own generated music (no bed added), 16:9, Real-ESRGAN x4plus to 1920x1080, -14.4 LUFS",
+   "first_post_date": "2026-11-18",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-556",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Df3Uc78udnq/",
+     "post_date": "2026-11-18 10:25",
+     "views": 102299,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-611",
+     "url": "https://x.com/ramztd/status/2124481076622172443",
+     "post_date": "2026-11-22 21:32",
+     "views": 2149,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-607",
+     "url": "https://www.threads.com/@ramg_td/post/DgEPW-8lrHk",
+     "post_date": "2026-11-23 10:51",
+     "views": 33,
+     "read_date": "2026-11-25",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-744",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7715259045938023698",
+     "post_date": "2026-12-04 10:45",
+     "views": 232,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-557",
+     "url": "https://www.facebook.com/reel/2226699447877358",
+     "views": 740217,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 104713,
+   "thumb": "thumbs/V-200.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep12-20261116/deliver/올릴_완성본/염력소녀참교육_12화_국밥집무릎갑질_완성본.mp4 @12.5s of 31.3s"
+  },
+  {
+   "v_id": "V-205",
+   "title": "염력 소녀 실사 참교육 13화 「우선 탑승」",
+   "title_full": "염력 소녀 실사 참교육 13화 「우선 탑승」 (실사, 가로 32.3 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 13,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · take 2 (30 s) with three take-1 shots, KO/EN subtitles burned, the take's own generated music (no bed added), 16:9, Real-ESRGAN to 1920x1080, -14.1 LUFS; vertical Shorts file from fit_vertical",
+   "first_post_date": "2026-11-20",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-571",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Df8dgR2uv-1/",
+     "post_date": "2026-11-20 10:20",
+     "views": 92012,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-614",
+     "url": "https://x.com/ramztd/status/2124765874464936058",
+     "post_date": "2026-11-23 16:22",
+     "views": 2015,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-608",
+     "url": "https://www.threads.com/@ramg_td/post/DgFHxMbnJUL",
+     "post_date": "2026-11-23 19:05",
+     "views": 3150,
+     "read_date": "2026-11-26",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-758",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7715813603500182792",
+     "post_date": "2026-12-05 22:37",
+     "views": 368,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-574",
+     "url": "https://www.facebook.com/reel/1627600042179570",
+     "views": 340263,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 97545,
+   "thumb": "thumbs/V-205.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep13-20261118/deliver/올릴_완성본/염력소녀참교육_13화_우선탑승_완성본.mp4 @12.9s of 32.3s"
+  },
+  {
+   "v_id": "V-187",
+   "title": "염력 소녀 실사 참교육 10화 「마트 계산대 새치기」",
+   "title_full": "염력 소녀 실사 참교육 10화 「마트 계산대 새치기」 (실사, 가로 30.0 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 10,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · one 30 s take (23 shots written, 31 cuts measured, mean 0.94 s), KO/EN/JA subtitles burned, Mixkit rock bed, 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-16",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-532",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DfyUgexOyrw/",
+     "post_date": "2026-11-16 11:50",
+     "views": 85599,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-570",
+     "url": "https://x.com/ramztd/status/2123398416801865948",
+     "post_date": "2026-11-19 21:50",
+     "views": 3595,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-573",
+     "url": "https://www.threads.com/@ramg_td/post/Df8epYcDOot",
+     "post_date": "2026-11-20 10:31",
+     "views": 5329,
+     "read_date": "2026-11-22",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-722",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7714313383423511815",
+     "post_date": "2026-12-01 21:35",
+     "views": 630,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-533",
+     "url": "https://www.facebook.com/reel/4192670391032939",
+     "views": 102974,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 95153,
+   "thumb": "thumbs/V-187.jpg",
+   "thumb_source": "projects/ai-video-hustle/productions/domoai/telekinesis-chamgyoyuk-ep10-20261115/deliver/올릴_완성본/염력소녀참교육_10화_마트계산대새치기_완성본.mp4 @12.0s of 30.0s"
+  },
+  {
+   "v_id": "V-233",
+   "title": "염력 소녀 실사 참교육 21화 「빨리 좀 해요」",
+   "title_full": "염력 소녀 실사 참교육 21화 「빨리 좀 해요」 (짚라인 갑질편; 실사, 가로 38.7 s, 세로판 있음)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 21,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 (23002) · 480p · three paid runs joined: gen 1 v4 18 s whole, gen 2 v3 0-11.79 s and 15.38-18.05 s, gen 2b v5 8 s ending 0.6-2.71 s and 4.71-8.06 s (edit/first_cut_v1.json); KO/EN subtitles (14 lines), Mixkit free track 「Lil Pump Type」 (its final hit on the HEIR tipping over on the landing deck), Real-ESRGAN to 1920x1080, -14 LUFS; covers 2:3 and 16:9 drawn by ChatGPT (「빨리 좀 해요!」, project 「Domo 염력vs파장 그림」)",
+   "first_post_date": "2026-11-30",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-715",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgXFkZTh2C-/",
+     "post_date": "2026-11-30 18:30",
+     "views": 45986,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-748",
+     "url": "https://x.com/ramztd/status/2128768257285030341",
+     "post_date": "2026-12-04 17:27",
+     "views": 44119,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-729",
+     "url": "https://www.threads.com/@ramg_td/post/DgeUUl0F_5Q",
+     "post_date": "2026-12-03 13:54",
+     "views": 100,
+     "read_date": "2026-12-06",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-716",
+     "url": "https://www.facebook.com/reel/1046013984565732",
+     "views": 45078,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 90205,
+   "thumb": null
+  },
+  {
+   "v_id": "V-220",
+   "title": "염력 소녀 실사 참교육 17화 「반응 좀 해 봐」",
+   "title_full": "염력 소녀 실사 참교육 17화 「반응 좀 해 봐」 (첫눈 눈뭉치편; 실사, 가로 34.0 s, 세로판 있음)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 17,
+   "tool": "Domo",
+   "made_on": "DomoAI Seedance 2.5 (23002) · 480p · seg 1 v2 (post b5be9b76) + seg 2 v2 (5b5ecf65, used in pieces) + inserts A (608e2a11, 4 s) and B (b6dec200, 5 s) cut in to fix the aim and the ending; first_cut.py, KO/EN subtitles (4 lines), Mixkit free track 「Comical」 (last beat on the lens burst), the HEIRESS's scream laid from seg 2 v2 after the burst, Real-ESRGAN to 1920x1080, -14.1 LUFS; covers 2:3 and 3:2 drawn by ChatGPT (「반응 좀 해 봐」)",
+   "first_post_date": "2026-11-25",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-665",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgJqThQOfsK/",
+     "post_date": "2026-11-25 13:22",
+     "views": 85102,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-714",
+     "url": "https://x.com/ramztd/status/2127236747549634797",
+     "post_date": "2026-11-30 12:02",
+     "views": 4391,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-686",
+     "url": "https://www.threads.com/@ramg_td/post/DgPKogfjYXS",
+     "post_date": "2026-11-27 16:41",
+     "views": 19,
+     "read_date": "2026-11-28",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-666",
+     "url": "https://www.facebook.com/reel/1456288246017950",
+     "views": 692312,
+     "read_date": "2026-11-28"
+    }
+   ],
+   "total_views": 89512,
+   "thumb": null
+  },
+  {
+   "v_id": "V-181",
+   "title": "염력 소녀 실사 참교육 8화 「호텔 뷔페 갑질」",
+   "title_full": "염력 소녀 실사 참교육 8화 「호텔 뷔페 갑질」 (실사, 가로 32.8 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 8,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · one 30 s take + two 5 s inserts (24 cuts, mean 1.29 s), 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-14",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-517",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DftNrI2u0_m/",
+     "post_date": "2026-11-14 12:13",
+     "views": 72281,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-524",
+     "url": "https://x.com/ramztd/status/2121563606731157692",
+     "post_date": "2026-11-14 20:19",
+     "views": 1316,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-554",
+     "url": "https://www.threads.com/@ramg_td/post/Df3Sc2JIWWd",
+     "post_date": "2026-11-18 10:08",
+     "views": 27,
+     "read_date": "2026-11-20",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-698",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7713053139074682119",
+     "post_date": "2026-11-28 12:05",
+     "views": 615,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-518",
+     "url": "https://www.facebook.com/reel/1199642006065233",
+     "views": 100487,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 74239,
+   "thumb": null
+  },
+  {
+   "v_id": "V-212",
+   "title": "염력 소녀 실사 참교육 14화 「해변 슈퍼카」",
+   "title_full": "염력 소녀 실사 참교육 14화 「해변 슈퍼카」 (실사, 가로 58.9 s; made on Cuddler)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 14,
+   "tool": "Domo",
+   "made_on": "**Cuddler** Seedance 2.5 · 480p (the Domo series' episode made on Cuddler while DomoAI is empty) · four generations each continued from a frame of the one before: A cmwrenzwea9oq11uc5hsnoqdl (212), B cmwrfstm64sj1t65qn23jrrif (239), C cmwri3oy7asghn82qhm4f1m8n (278, 0-15.0 s used), new ending C2 cmwrlqn76bc78n82qkjaildsc (106), the car maker's marks and plates covered locally in all four (joined/cover/*_nomark.mp4), joined in first_cut.py, KO/EN subtitles (11 lines), two Cuddler Lyria 3 tracks (10 cr: sneaky surf guitar 9.9-38.8 s, fast ska from 51.2 s to its own final chord on the hold), Real-ESRGAN to 1920x1080, -14.1 LUFS; ChatGPT cover 「돗자리 위에 주차한 대가」; vertical Shorts file from fit_vertical",
+   "first_post_date": "2026-11-23",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-609",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgEQaH1OE8K/",
+     "post_date": "2026-11-23 11:00",
+     "views": 27418,
+     "read_date": "2026-11-26",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-617",
+     "url": "https://x.com/ramztd/status/2125476707637637590",
+     "post_date": "2026-11-25 15:28",
+     "views": 1120,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-667",
+     "url": "https://www.threads.com/@ramg_td/post/DgJ58iADZ9u",
+     "post_date": "2026-11-25 15:40",
+     "views": 42738,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-762",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7716037718685371656",
+     "post_date": "2026-12-06 13:07",
+     "views": 1890,
+     "read_date": "2026-12-09",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-610",
+     "url": "https://www.facebook.com/reel/1516789760271197/",
+     "views": 445413,
+     "read_date": "2026-11-26"
+    }
+   ],
+   "total_views": 73166,
+   "thumb": null
+  },
+  {
+   "v_id": "V-161",
+   "title": "염력 소녀 실사 참교육 2화 「카페 갑질」",
+   "title_full": "염력 소녀 실사 참교육 2화 「카페 갑질」 (실사, 가로 22.8 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 2,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · 30 s one take, 16:9, Real-ESRGAN x4plus to 1920x1080",
+   "first_post_date": "2026-11-08",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-444",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Dfe2CAhulwv/",
+     "post_date": "2026-11-08 22:17",
+     "views": 34445,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-437",
+     "url": "https://x.com/ramztd/status/2119255713814134803",
+     "post_date": "2026-11-08 11:28",
+     "views": 2294,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-458",
+     "url": "https://www.threads.com/@ramg_td/post/DflVFUsmNt4",
+     "post_date": "2026-11-11 10:45",
+     "views": 34415,
+     "read_date": "2026-11-19",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-604",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7710841894401494279",
+     "post_date": "2026-11-22 13:04",
+     "views": 477,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-435",
+     "url": "https://www.facebook.com/reel/1105404812398747",
+     "views": 355065,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 71631,
+   "thumb": null
+  },
+  {
+   "v_id": "V-176",
+   "title": "해결사, 정리했습니다",
+   "title_full": "해결사, 정리했습니다 (국밥집 알바 EP.06, 실사 액션 32 s, 세로)",
+   "series": "국밥집 알바",
+   "episode": 6,
+   "tool": "Newtake",
+   "made_on": "Newtake MCP Seedance 2.5 720P (v4 30 s + v3 + inserts A, B, C 5 s; montage v7)",
+   "first_post_date": "2026-11-16",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-752",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgkEx6ROpAr/",
+     "post_date": "2026-12-05 19:34",
+     "views": 6450,
+     "read_date": "2026-12-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-619",
+     "url": "https://x.com/ramztd/status/2125079148104438022",
+     "post_date": "2026-11-24 13:08",
+     "views": 646,
+     "read_date": "2026-11-26",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-579",
+     "url": "https://www.threads.com/@ramg_td/post/Df_D1S3n97j",
+     "post_date": "2026-11-21 12:51",
+     "views": 33000,
+     "read_date": "2026-11-25",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-535",
+     "url": "https://www.youtube.com/shorts/zTdaqbAxuXk",
+     "post_date": "2026-11-16 13:52",
+     "views": 25564,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-753",
+     "url": "https://www.facebook.com/reel/1676781077482692",
+     "views": 3665,
+     "read_date": "2026-12-08"
+    }
+   ],
+   "total_views": 65660,
+   "thumb": null
+  },
+  {
+   "v_id": "V-210",
+   "title": "염력 소녀 실사 참교육 15화 「구두 올리기」",
+   "title_full": "염력 소녀 실사 참교육 15화 「구두 올리기」 (실사, 가로 47.9 s; made on Cuddler)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 15,
+   "tool": "Domo",
+   "made_on": "**Cuddler** Seedance 2.5 · 480p (the Domo series' episode made on Cuddler while DomoAI is empty) · three generations each continued from the last frame of the one before: A cmwq35i2s049pkvo35oh7ll9i (199), B take 3 cmwqg2nv41x7vn82qncynvlpq (186), C take 2 cmwqkpp8q077g3to3wyqtolhe (265), joined in first_cut.py with two cuts inside C (3.70-4.46 out; ends at 17.875 before the take's broken last shot), KO/EN subtitles (6 lines), two Cuddler Lyria 3 tracks (10 cr: sneaky pizzicato 5.7-32.7 s, circus march 33.8 s to its own final chord on the hold), Real-ESRGAN to 1920x1080, -14.0 LUFS; ChatGPT cover 「앞좌석에 구두를 올린 대가」; vertical Shorts file from fit_vertical",
+   "first_post_date": "2026-11-22",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-602",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgB48BdOLPk/",
+     "post_date": "2026-11-22 12:57",
+     "views": 52002,
+     "read_date": "2026-11-24",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-620",
+     "url": "https://x.com/ramztd/status/2126093519517597966",
+     "post_date": "2026-11-27 08:19",
+     "views": 4570,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-671",
+     "url": "https://www.threads.com/@ramg_td/post/DgKSLy7G8q5",
+     "post_date": "2026-11-25 19:11",
+     "views": 57,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-603",
+     "url": "https://www.facebook.com/reel/1612106490228423/",
+     "views": 80249,
+     "read_date": "2026-11-24"
+    }
+   ],
+   "total_views": 56629,
+   "thumb": null
+  },
+  {
+   "v_id": "V-234",
+   "title": "공사장 탈출",
+   "title_full": "공사장 탈출 (Dreamina 실사 좀비 액션, 가로 40.5 s, 세로판 있음)",
+   "series": "Dreamina 실사 단편",
+   "episode": null,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · kept takes in story order: A1 v5 and A2 v5 r3 (sped 1.15-1.3x for the chase), B v1 with the bh v1 insert (zoomed 20% from the top), C v1 0-7.1 s, ending ce v1 0-3.45 s (edit/first_cut_i232_v1.json); music 「High Rise Escape」 (Dreamina web AI 음악, MiniMax Music 3.0, 35); edit first_cut at 24 fps, KO+EN lines, Real-ESRGAN to 1920x1080, -14 LUFS, 1-frame ChatGPT poster cover on the X/Threads file (3:2, the father alone), 9:16 version without a cover; 1,361 credits over 9 runs",
+   "first_post_date": "2026-12-01",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-718",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgZciLBsJSu/",
+     "post_date": "2026-12-01 16:29",
+     "views": 54606,
+     "read_date": "2026-12-06",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-719",
+     "url": "https://www.facebook.com/reel/2229052774681286",
+     "views": 65491,
+     "read_date": "2026-12-06"
+    }
+   ],
+   "total_views": 54606,
+   "thumb": null
+  },
+  {
+   "v_id": "V-235",
+   "title": "언니가 대신 간다 1화",
+   "title_full": "언니가 대신 간다 1화 (Dreamina 실사 오피스 코미디, pilot, 가로 86 s, 세로판 있음)",
+   "series": "언니가 대신 간다",
+   "episode": 1,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · ten kept takes in story order: A v1, B v1 to 2.24 s, the 진희 insert BJ3 v1, B v1 from 2.24 s, C1 v1, then C2, D1, D2, E1, E2 v1 and E3 v1 (12 s), each opening on the last frame of the take before (edit/first_cut_v1.json); music 「Desk Turnabout」 (Dreamina web AI 음악, MiniMax Music 3.0, 35); edit first_cut at 24 fps, KO+EN lines, Real-ESRGAN to 1920x1080, -14 LUFS, 1-frame ChatGPT poster cover on the X/Threads file (3:2), 9:16 version without a cover; 1,667 credits over 13 runs",
+   "first_post_date": "2026-12-01",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-742",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Dggib2WOOgl/",
+     "post_date": "2026-12-04 10:37",
+     "views": 39329,
+     "read_date": "2026-12-06",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-720",
+     "url": "https://www.youtube.com/shorts/3masbrknrMI",
+     "post_date": "2026-12-01 18:30",
+     "views": 1352,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-745",
+     "url": "https://www.facebook.com/reel/1131082789801296",
+     "views": 53621,
+     "read_date": "2026-12-06"
+    }
+   ],
+   "total_views": 40681,
+   "thumb": null
+  },
+  {
+   "v_id": "V-185",
+   "title": "저승사자 전학생 3화 「첫 번째 거짓말」",
+   "title_full": "저승사자 전학생 3화 「첫 번째 거짓말」 (실사 판타지 로맨스, 계단 시간 정지·초콜릿·첫 거짓말, 16:9 30.0 s)",
+   "series": "저승사자 전학생",
+   "episode": 3,
+   "tool": "Cuddler",
+   "made_on": "Cuddler · Seedance 2.5 · 30 s one take",
+   "first_post_date": "2026-11-19",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-565",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Df5-XY0uy7f/",
+     "post_date": "2026-11-19 11:10",
+     "views": 38431,
+     "read_date": "2026-11-21",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-613",
+     "url": "https://x.com/ramztd/status/2126240233226387905",
+     "post_date": "2026-11-27 18:02",
+     "views": 562,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-566",
+     "url": "https://www.facebook.com/reel/2148131725788219",
+     "views": 9334,
+     "read_date": "2026-11-21"
+    }
+   ],
+   "total_views": 38993,
+   "thumb": null
+  },
+  {
+   "v_id": "V-224",
+   "title": "염력 소녀 실사 참교육 18화 「붕어빵 새치기」",
+   "title_full": "염력 소녀 실사 참교육 18화 「붕어빵 새치기」 (붕어빵 줄 새치기편; 실사, 가로 32.9 s, 세로판 있음)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 18,
+   "tool": "Domo",
+   "made_on": "DomoAI Seedance 2.5 (23002) · 480p · seg 1 v5 (post 208d2244) with v4's tail-swat shot (df81d85c) + seg 2 v5 (ef54a8e9) + ending insert v3 (883b52a2, 6 s, 85 cr); tight cut edit/tight_v2.py (38.6 → 31.8 s: held stretches cut, 1.0-1.26x per piece, cuts on the beat), first_cut.py, KO/EN subtitles (9 lines), Mixkit free track 「Siren Song」 (its last hit on the plough into the snow heap), Real-ESRGAN to 1920x1080, -14 LUFS; covers 2:3 and 3:2 drawn by ChatGPT (「붕어빵 새치기」)",
+   "first_post_date": "2026-11-26",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-675",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgMlpylOEGK/",
+     "post_date": "2026-11-26 16:39",
+     "views": 31380,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-724",
+     "url": "https://x.com/ramztd/status/2127727391200166274",
+     "post_date": "2026-12-01 20:31",
+     "views": 2505,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-697",
+     "url": "https://www.threads.com/@ramg_td/post/DgRPiUOjG13",
+     "post_date": "2026-11-28 12:02",
+     "views": 37,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-676",
+     "url": "https://www.facebook.com/reel/2119102838755127",
+     "views": 178303,
+     "read_date": "2026-12-03"
+    }
+   ],
+   "total_views": 33922,
+   "thumb": null
+  },
+  {
+   "v_id": "V-243",
+   "title": "수호천사 6화 「텅 빈 해변」",
+   "title_full": "수호천사 6화 「텅 빈 해변」 (Dreamina 실사 해일 판타지, 대사 없음, 가로 30.9 s, 세로판 있음)",
+   "series": "수호천사",
+   "episode": 6,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · the takes marked yes or part on CREDIT-LEDGER I-250 (take A whole, take B shots 1-4 without the devil charge, take C2 trimmed), cut as edit/tight_v1.mp4 (edit/build_tight.py: every trim on a shot boundary, 3.8 s of still frames dropped) and finished with edit/first_cut_v1.json; music 「Silent Guardian」 (Dreamina web AI 음악, MiniMax Music 3.0, 35) in two entries, its one big hit on the walls starting to fall; edit first_cut at 24 fps, no lines, Real-ESRGAN to 1920x1080, -14 LUFS, 1-frame ChatGPT poster cover on the X/Threads file, 9:16 version without a cover; 987 credits (tests 255, A 187, B 204, C2 238, W 68 discarded, music 35; CREDIT-LEDGER I-250)",
+   "first_post_date": "2026-12-06",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-764",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgmrmGyA2ZH/",
+     "post_date": "2026-12-06 19:51",
+     "views": 33235,
+     "read_date": "2026-12-09",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-765",
+     "url": "https://www.facebook.com/reel/2283146405579073",
+     "views": 5002,
+     "read_date": "2026-12-09"
+    }
+   ],
+   "total_views": 33235,
+   "thumb": null
+  },
+  {
+   "v_id": "V-143",
+   "title": "염력 소녀 실사 참교육 1화 「편의점 갑질」",
+   "title_full": "염력 소녀 실사 참교육 1화 「편의점 갑질」 (실사, 세로 28 s)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 1,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · 30 s one take, vertical, Real-ESRGAN x4plus to 1080x1920",
+   "first_post_date": "2026-11-07",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-442",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DfelZgOutB_/",
+     "post_date": "2026-11-08 19:52",
+     "views": 0,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-443",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DferHoguFC2/",
+     "post_date": "2026-11-08 20:42",
+     "views": 27492,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-428",
+     "url": "https://x.com/ramztd/status/2118890960386134145",
+     "post_date": "2026-11-07 11:19",
+     "views": 2831,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-457",
+     "url": "https://www.threads.com/@ramg_td/post/DfioZ23D2CI",
+     "post_date": "2026-11-10 09:36",
+     "views": 253,
+     "read_date": "2026-11-20",
+     "source": "cpp"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-479",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7706336096233245960",
+     "post_date": "2026-11-10 09:40",
+     "views": 145,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-463",
+     "url": "https://www.youtube.com/shorts/AjPy2QrqPeA",
+     "post_date": "2026-11-09 11:51",
+     "views": 2122,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-434",
+     "url": "https://www.facebook.com/reel/1170800638705892",
+     "views": 137081,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 32843,
+   "thumb": null
+  },
+  {
+   "v_id": "V-090",
+   "title": "알바생의 정체",
+   "title_full": "알바생의 정체 (국밥집 알바 EP.01, 실사 액션 58.4 s)",
+   "series": "국밥집 알바",
+   "episode": 1,
+   "tool": "Pollo",
+   "made_on": "Pollo MCP Seedance 2.5",
+   "first_post_date": "2026-10-29",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-285",
+     "url": "https://x.com/ramztd/status/2115737792080990341",
+     "post_date": "2026-10-29 18:29",
+     "views": 2822,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-326",
+     "url": "https://www.threads.com/@ramg_td/post/DfHiuXWjba5",
+     "post_date": "2026-10-30 21:07",
+     "views": 5210,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-327",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7702432331692363026",
+     "post_date": "2026-10-30 21:11",
+     "views": 1298,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-338",
+     "url": "https://www.youtube.com/shorts/50wa0_6Nbuw",
+     "post_date": "2026-10-31 16:51",
+     "views": 20156,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 29486,
+   "thumb": null
+  },
+  {
+   "v_id": "V-213",
+   "title": "초능력 남매 2화 「한강 치킨」",
+   "title_full": "초능력 남매 2화 「한강 치킨」 (Cuddler 실사 액션 코미디, 가로 43.0 s, 세로판 있음)",
+   "series": "초능력 남매",
+   "episode": 2,
+   "tool": "Cuddler",
+   "made_on": "Cuddler Seedance 2.5 · 480p · one scene from four takes: 시비 gen1 cmwqnw6by1t5c11jkn5xojpcx (0 to 4.875 s used), 등장과 각성 8 s gen1b cmwrerbmn6l3m11jkzdj5zclg, 싸움 15 s v4 gen2 cmwrhz1ocaw5s11ucajeia7k5 (199 cr), 얼림과 끝 15 s v2 gen3 cmwrk7n1c5bk0t65qog1pz814 (199 cr; 0 to 12.45 s used, the walk-off shot dropped on the user's 「마지막 컷을 빼고 끝내」); video 1,169 cr over every take, discarded ones included, plus Cuddler Lyria 3 Pro music 10 cr (rows: CREDIT-LEDGER work id power-siblings-ep2); joined locally with ffmpeg (join_videos is forbidden on this account), first_cut.py (spec ep02/edit/ps_ep02_ga.json): no subtitles (no words), the music's drop on the first fight frame and its 38.45 s hit on the drumstick bite, ducked under the clip sound (mix 가), brand-like marks painted out in two takes (ep02/edit/cover_marks.py: the emblem on the red box in the fight, the logo on the box in the freeze; user 「가려 (Recommended)」), Real-ESRGAN to 1920x1080, -14.2 LUFS, 9:16 cut for YouTube Shorts and TikTok; 3-frame ChatGPT cover (v3, the moment before the strike back) at the head, 람쥐썬더 mark; X cut carries the Cuddler corner watermark from 39.9 s to the end only, the others none",
+   "first_post_date": "2026-11-23",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-651",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgFEK2uOitY/",
+     "post_date": "2026-11-23 18:32",
+     "views": 7692,
+     "read_date": "2026-11-26",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-626",
+     "url": "https://x.com/ramztd/status/2126612915344269635",
+     "post_date": "2026-11-28 18:43",
+     "views": 21498,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-652",
+     "url": "https://www.facebook.com/reel/1547456110539284/",
+     "views": 63572,
+     "read_date": "2026-11-26"
+    }
+   ],
+   "total_views": 29190,
+   "thumb": null
+  },
+  {
+   "v_id": "V-231",
+   "title": "수호천사 4화 「오늘따라 못된 고양이」",
+   "title_full": "수호천사 4화 「오늘따라 못된 고양이」 (Dreamina 실사 판타지 코미디, 가로 32.6 s, 세로판 있음)",
+   "series": "수호천사",
+   "episode": 4,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · five takes in story order: g1v1 dawn, the angel into the cat (5 s, 85), g2v1 mug and mirror (7 s, 119), g3v1 socket (6 s, 102), g4v1 night, the angel out of the cat and one slash (6 s, 102), g5v1 dawn, the angel leaves and the glass (7 s, 119); music 「Hidden Mischief」 (Dreamina web AI 음악, MiniMax Music 3.0, 35); edit first_cut at 24 fps, KO+EN lines, Real-ESRGAN to 1920x1080, -14 LUFS, 1-frame ChatGPT poster cover on the X/Threads file, 9:16 version without a cover; 562 credits",
+   "first_post_date": "2026-11-30",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-710",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgV-hFxBHkG/",
+     "post_date": "2026-11-30 08:09",
+     "views": 29088,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-711",
+     "url": "https://www.facebook.com/reel/1190370273940984/",
+     "views": 98338,
+     "read_date": "2026-12-03"
+    }
+   ],
+   "total_views": 29088,
+   "thumb": null
+  },
+  {
+   "v_id": "V-230",
+   "title": "염력 소녀 실사 참교육 20화 「옜다, 천 원」",
+   "title_full": "염력 소녀 실사 참교육 20화 「옜다, 천 원」 (인형뽑기 가게 진상편; 실사, 가로 30.2 s, 세로판 있음; Domo 시리즈의 Cuddler 편, 14화처럼)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 20,
+   "tool": "Cuddler",
+   "made_on": "Cuddler · Seedance 2.5 · 480p · two paid 30 s takes joined (v13b take 1 as the base + v12b take 1's HEROINE close-up and uppercut, edit/assemble_combined_v1.py); the forehead note's portrait and '10000' blurred and a '1000' tracked on (edit/note_cover.py); first_cut.py, KO/EN subtitles (9 lines), Mixkit free track 「Try Me」 (its hit on the note into his mouth), Real-ESRGAN to 1920x1080, -14 LUFS; covers 2:3 and 16:9 drawn by ChatGPT (「옜다, 천 원」); X cut with the Cuddler corner mark in the last 3 s only (edit/make_x_cut.py)",
+   "first_post_date": "2026-11-29",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-704",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgTvWFvMiEl/",
+     "post_date": "2026-11-29 11:18",
+     "views": 25569,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-732",
+     "url": "https://x.com/ramztd/status/2128323136198459697",
+     "post_date": "2026-12-03 11:59",
+     "views": 2784,
+     "read_date": "2026-12-06",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-721",
+     "url": "https://www.threads.com/@ramg_td/post/DgZ_G_wmjZj",
+     "post_date": "2026-12-01 21:32",
+     "views": 140,
+     "read_date": "2026-12-06",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-705",
+     "url": "https://www.facebook.com/reel/1869477194243025",
+     "views": 176692,
+     "read_date": "2026-12-03"
+    }
+   ],
+   "total_views": 28493,
+   "thumb": null
+  },
+  {
+   "v_id": "V-019",
+   "title": "김치싸대기 대신 맞기",
+   "title_full": "김치싸대기 대신 맞기 (뉴테이크 1편)",
+   "series": "뉴테이크 김치 막장",
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake · Seedance 2.5 · 50 s · 1080p",
+   "first_post_date": "2026-10-04",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-043",
+     "url": "https://x.com/ramztd/status/2106719911192195312",
+     "post_date": "2026-10-04 21:15",
+     "views": 24900,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-120",
+     "url": "https://www.threads.com/@ramg_td/post/DeEn1Lrjzvz",
+     "post_date": "2026-10-04 21:22",
+     "views": 92,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-072",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7692787218678549767",
+     "post_date": "2026-10-04 21:23",
+     "views": 801,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-179",
+     "url": "https://www.youtube.com/shorts/8cwcakY24xo",
+     "post_date": "2026-10-20 11:00",
+     "views": 1887,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 27680,
+   "thumb": null
+  },
+  {
+   "v_id": "V-226",
+   "title": "수호천사 3화 「하루 종일 무례했던 남자」",
+   "title_full": "수호천사 3화 「하루 종일 무례했던 남자」 (Dreamina 실사 판타지 코미디, 가로 34.8 s, 세로판 있음)",
+   "series": "수호천사",
+   "episode": 3,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · seven takes in story order: a1v1 manhole (opening wide and the cover push), a1iv1 block insert (4 s, 68), a2v1 pot (5 s, 85), a2rv1 her reaction insert (4 s, 68; 0.4-2.6 s used), a3v1 umbrella grab (6 s, 102; from 0.55 s), n1v1 night (7 s, 119), m1v1 morning (7 s, 119); a3sv1 (4 s, 68) made no power line and is left out; edit first_cut at 24 fps, KO+EN lines 「뭐예요?!」「아 진짜…」「제 우산!」, dips into night and morning, 1.0 s held end, the takes' own sound plus 「Rainy Secret Guardian」 (Dreamina web AI 음악, MiniMax Music 3.0, 35; intro under the opening and the morning, groove under the day, none at night), Real-ESRGAN to 1920x1080, -14.2 LUFS, TP -3.4; cover drawn by ChatGPT (2:3 and 3:2)",
+   "first_post_date": "2026-11-28",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-700",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgR9LfrFgRs/",
+     "post_date": "2026-11-28 18:40",
+     "views": 21577,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-701",
+     "url": "https://www.facebook.com/reel/1936026897757024/",
+     "views": 149084,
+     "read_date": "2026-12-03"
+    }
+   ],
+   "total_views": 21577,
+   "thumb": null
+  },
+  {
+   "v_id": "V-225",
+   "title": "염력 소녀 실사 참교육 19화 「다시 닦으면 되잖아요」",
+   "title_full": "염력 소녀 실사 참교육 19화 「다시 닦으면 되잖아요」 (셀프세차장 모래 물편; 실사, 가로 31.4 s, 세로판 있음)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 19,
+   "tool": "Domo",
+   "made_on": "DomoAI Seedance 2.5 (23002) · 480p · seg 1 v2 (post c0e04cbb) to frame 253 + seg 2 v3 (post a26f42bc, 20 s, 280 cr); 30-second cut edit/cut30_v1.py (all 1x, 0.45 s of dead frames cut, to stay over the 30 s CEP floor), first_cut.py, KO/EN subtitles (8 lines), Mixkit free track 「Epical Drums 02」 (its last hit on the splash into the puddle), Real-ESRGAN to 1920x1080, -14 LUFS; covers 2:3 and 3:2 drawn by ChatGPT (「다시 닦으면 되잖아요」)",
+   "first_post_date": "2026-11-27",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-688",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgPXNIfuyh6/",
+     "post_date": "2026-11-27 18:31",
+     "views": 18548,
+     "read_date": "2026-12-01",
+     "source": "cpp"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-731",
+     "url": "https://x.com/ramztd/status/2128026567477752315",
+     "post_date": "2026-12-02 16:20",
+     "views": 1521,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-712",
+     "url": "https://www.threads.com/@ramg_td/post/DgWEXg_DR1e",
+     "post_date": "2026-11-30 09:01",
+     "views": 324,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-689",
+     "url": "https://www.facebook.com/reel/1163667146521988",
+     "views": 45593,
+     "read_date": "2026-12-01"
+    }
+   ],
+   "total_views": 20393,
+   "thumb": null
+  },
+  {
+   "v_id": "V-208",
+   "title": "아파트 경비원 할아버지 2화 「꺼」",
+   "title_full": "아파트 경비원 할아버지 2화 「꺼」 (Cuddler 실사 참교육, 가로 43.2 s)",
+   "series": "아파트 경비원 할아버지",
+   "episode": 2,
+   "tool": "Cuddler",
+   "made_on": "Cuddler Seedance 2.5 · 480p · front 22 s v3 gen1 (11-20) + back 15 s v5 gen2 cmwpu7b8x4cei14oex6wzsu8i (199 cr) with pieces of the 11-20 v3/v4 back takes spliced in by the user's direction (「기존에 만들었떤거 붙여서 편집해서」, 「제압하는 장면 더 넣어봐」, 「액션 최대한 다 넣어줘」, 「핸드폰 뺏는거랑 좀더 자연스럽게」), joined locally with ffmpeg (join_videos is forbidden on this account), first_cut.py: KO/EN subtitles (4 lines), three Cuddler Lyria 3 cues (15 cr: tense, fight, warm; fight stretch LRA 1.2 LU, floor about -21 dBFS, quiet only before 「꺼」), Real-ESRGAN to 1920x1080, -14 LUFS, 9:16 cut for YouTube Shorts; 3-frame ChatGPT cover (stare-down; the throw poster was refused twice by ChatGPT's violence check) at the head, 람쥐썬더 mark; X cut carries the Cuddler corner watermark from 40 s to the end only, the others none",
+   "first_post_date": "2026-11-21",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-597",
+     "url": "https://www.instagram.com/reel/Df_jQbEOa5x/",
+     "post_date": "2026-11-21 15:08",
+     "views": 14858,
+     "read_date": "2026-11-23",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-596",
+     "url": "https://www.youtube.com/shorts/O5MBHse5biM",
+     "post_date": "2026-11-21 15:05",
+     "views": 1917,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-598",
+     "url": "https://www.facebook.com/reel/1442919947426936",
+     "views": 8322,
+     "read_date": "2026-11-23"
+    }
+   ],
+   "total_views": 16775,
+   "thumb": null
+  },
+  {
+   "v_id": "V-001",
+   "title": "퇴근길 픽업",
+   "title_full": "퇴근길 픽업 (K드라마 1편)",
+   "series": "K드라마",
+   "episode": null,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 15 s",
+   "first_post_date": "2026-09-05",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-001",
+     "url": "https://x.com/ramztd/status/2096128820571246703",
+     "post_date": "2026-09-05 15:50",
+     "views": 15300,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 15300,
+   "thumb": null
+  },
+  {
+   "v_id": "V-033",
+   "title": "배달의민족 홍보 영상",
+   "title_full": "배달의민족 홍보 영상 (Claude Code)",
+   "series": null,
+   "episode": null,
+   "tool": "own",
+   "made_on": "Claude Code + Opus",
+   "first_post_date": "2026-10-05",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-076",
+     "url": "https://x.com/ramztd/status/2107017392908038463",
+     "post_date": "2026-10-05 16:57",
+     "views": 12200,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-122",
+     "url": "https://www.threads.com/@ramg_td/post/DeGuqD9iWcD",
+     "post_date": "2026-10-05 17:00",
+     "views": 2681,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 14881,
+   "thumb": null
+  },
+  {
+   "v_id": "V-240",
+   "title": "데리러 왔는데 일만 하고 감",
+   "title_full": "데리러 왔는데 일만 하고 감 (초보 사신 2화; Dreamina 실사 코미디, 대사 없음, 가로 36 s, 세로판 있음)",
+   "series": "초보 사신",
+   "episode": 2,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 m2v · 480p · one 30 s generation f1 v1 (9 shots cut inside the generation, 4 refs: reaper, grandmother, dog, day yard plate) with the added 5 s kimjang shot k1 v1 (3 refs) placed at the f1 cut at 21.33 s; the decisive shot d1 v1 was a test and is not in the cut; edit first_cut at 24 fps (edit/reaper_ep02_cut_v1.json), the outgoing sound 0.4 s under the incoming picture at both joins, no new music (the generation's own music and sound), no subtitles, Real-ESRGAN to 1920x1080, -14.2 LUFS, 1-frame ChatGPT poster cover (3:2) on the X/Threads file, 9:16 version without a cover; 680 credits over 3 runs (CREDIT-LEDGER I-249 rows)",
+   "first_post_date": "2026-12-05",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-749",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgjOchehKyJ/",
+     "post_date": "2026-12-05 11:38",
+     "views": 13781,
+     "read_date": "2026-12-09",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-750",
+     "url": "https://www.facebook.com/reel/1131228709713987",
+     "views": 51556,
+     "read_date": "2026-12-08"
+    }
+   ],
+   "total_views": 13781,
+   "thumb": null
+  },
+  {
+   "v_id": "V-207",
+   "title": "초능력 남매 1화 「치킨 마지막 조각」",
+   "title_full": "초능력 남매 1화 「치킨 마지막 조각」 (Cuddler 실사 코미디, 가로 40.2 s)",
+   "series": "초능력 남매",
+   "episode": 1,
+   "tool": "Cuddler",
+   "made_on": "Cuddler Seedance 2.5 · 480p · v8 front 20 s v3 (265 cr) + back 20 s v5 (265 cr; v4 265 discarded, no:story), joined locally (ffmpeg concat; join_videos is forbidden on this account), Cuddler Lyria 3 Pro music (10 cr) ducked under the clip sound, scaled to 1920x1080, mix -15.2 LUFS, 3-frame ChatGPT cover at the head, 람쥐썬더 mark; X cut carries the Cuddler corner watermark from 37 s to the end only (user 2026-11-20 「워터마크 가 마지막에만 뜨게하고 워터마크가 아예 없는 버전도 나야하는데」), the others none",
+   "first_post_date": "2026-11-21",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-594",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Df_C4jouid3/",
+     "post_date": "2026-11-21 10:26",
+     "views": 13016,
+     "read_date": "2026-11-23",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-672",
+     "url": "https://x.com/ramztd/status/2125549577579491731",
+     "post_date": "2026-11-25 20:18",
+     "views": 631,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-595",
+     "url": "https://www.facebook.com/reel/1460037886344798",
+     "views": 3807,
+     "read_date": "2026-11-23"
+    }
+   ],
+   "total_views": 13647,
+   "thumb": null
+  },
+  {
+   "v_id": "V-239",
+   "title": "수호천사 5화 「자리 뺏는 남자」",
+   "title_full": "수호천사 5화 「자리 뺏는 남자」 (Dreamina 실사 막차 공포 판타지, 가로 62.8 s, 세로판 있음)",
+   "series": "수호천사",
+   "episode": 5,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · the takes marked yes or part on CREDIT-LEDGER I-246 (hook h1v1, the carriage build g6v1, inserts i1-i5, the platform g8 takes, the swallow g7bv2, the blast g9v2, the release g9ev1, the empty carriage g9v1, the platform and street g5v1), cut as edit/ep05_test_v14.mp4 and ended (first_cut_v2) on the black after the feather erases the last red eye, the walk into the street dropped (user 「아이거 마무리 그냥 눈에 깃털떨어지는걸로 마무리할까 ??」, 「엔딩에서 굳이 걸어나가는거 보여줄 필요가있나 싶어서」); music 「Last Train Pulse」 (Dreamina web AI 음악, MiniMax Music 3.0, 35) under 3.3-41.4 s, its hit on the black of the swallow; edit first_cut at 24 fps, KO+EN lines, Real-ESRGAN to 1920x1080, -14 LUFS, 1-frame ChatGPT poster cover on the X/Threads file, 9:16 version without a cover; 2,755 credits",
+   "first_post_date": "2026-12-03",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-740",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgeipTgCnxZ/",
+     "post_date": "2026-12-03 15:59",
+     "views": 12799,
+     "read_date": "2026-12-06",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-741",
+     "url": "https://www.facebook.com/reel/1155965700628100/",
+     "views": 75765,
+     "read_date": "2026-12-06"
+    }
+   ],
+   "total_views": 12799,
+   "thumb": null
+  },
+  {
+   "v_id": "V-241",
+   "title": "스키장 새치기",
+   "title_full": "스키장 새치기 (Dreamina 실사 리프트 알바 응징 코미디, 가로 35 s, 세로판 있음)",
+   "series": "선 넘지 마세요",
+   "episode": null,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · edit first_cut at 24 fps (edit/first_cut_ski_v1.json), KO+EN lines, music 「Slope Side Pause」 (35 credits), Real-ESRGAN to 1920x1080, -14.4 LUFS, 1-frame ChatGPT poster cover (3:2, stills/ski_cover_3x2_v1.png) on the X/Threads file, 9:16 version without a cover (top line 「스키장 [새치기]」); generation runs in CREDIT-LEDGER I-247 rows",
+   "first_post_date": "2026-12-06",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-746",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Dgl5hv5hCOR/",
+     "post_date": "2026-12-06 12:33",
+     "views": 12453,
+     "read_date": "2026-12-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-761",
+     "url": "https://www.facebook.com/reel/1670851578016130",
+     "views": 11829,
+     "read_date": "2026-12-08"
+    }
+   ],
+   "total_views": 12453,
+   "thumb": null
+  },
+  {
+   "v_id": "V-025",
+   "title": "돈봉투 대신 맞기 — 어머니, 이번엔 돈봉투예요?",
+   "title_full": "돈봉투 대신 맞기 — 어머니, 이번엔 돈봉투예요? (뉴테이크 2편)",
+   "series": "뉴테이크 김치 막장",
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake · Seedance 2.0 Mini (+ Wan 3.0 Prime takes unused) · 49.6 s · 1080p · 9:16",
+   "first_post_date": "2026-10-11",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-052",
+     "url": "https://x.com/ramztd/status/2109085383699128515",
+     "post_date": "2026-10-11 09:55",
+     "views": 6500,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-127",
+     "url": "https://www.threads.com/@ramg_td/post/DeVbGZWF5FP",
+     "post_date": "2026-10-11 09:57",
+     "views": 56,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-089",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7695207956597493010",
+     "post_date": "2026-10-11 09:57",
+     "views": 1700,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-180",
+     "url": "https://www.youtube.com/shorts/KhhlInwn0PM",
+     "post_date": "2026-10-21 11:00",
+     "views": 1834,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 10090,
+   "thumb": null
+  },
+  {
+   "v_id": "V-071",
+   "title": "무료 AI 영상 사이트 3곳",
+   "title_full": "무료 AI 영상 사이트 3곳 (정보 릴스, @ramg_td)",
+   "series": "람쥐썬더 정보 릴스·카드뉴스",
+   "episode": null,
+   "tool": "own",
+   "made_on": "branding reel-info",
+   "first_post_date": "2026-10-19",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-192",
+     "url": "https://x.com/ramztd/status/2112017040844455980",
+     "post_date": "2026-10-19 12:04",
+     "views": 4338,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-194",
+     "url": "https://www.threads.com/@ramg_td/post/DeqUQpZk9tk",
+     "post_date": "2026-10-19 12:41",
+     "views": 5221,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 9559,
+   "thumb": null
+  },
+  {
+   "v_id": "V-211",
+   "title": "수호천사 「아무 일 없는 하루」",
+   "title_full": "수호천사 「아무 일 없는 하루」 (Dreamina 실사 판타지, 가로 38.4 s, 세로판 있음)",
+   "series": "수호천사",
+   "episode": null,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · seven cuts, one generation each: 아침 부엌 (85), 횡단보도 take 3 (85), 지하철 (85), 점심 광장 (85), 퇴근길 골목 (85), 밤 침실과 아파트 8 s (136), 다음 날 아침 (85); edit first_cut_v2 (story order, hard cuts, no end hold, one grade), no music on the user's word, the takes' own sound levelled per take, Real-ESRGAN x4plus to 1920x1080, -15.5 LUFS, peak -3.0 dBFS; cover drawn by ChatGPT",
+   "first_post_date": "2026-11-23",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-648",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgEpCQqJyxj/",
+     "post_date": "2026-11-23 14:35",
+     "views": 8285,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-632",
+     "url": "https://x.com/ramztd/status/2125172637630648511",
+     "post_date": "2026-11-24 19:20",
+     "views": 356,
+     "read_date": "2026-11-26",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-649",
+     "url": "https://www.facebook.com/reel/4918757468393777/",
+     "views": 39684,
+     "read_date": "2026-11-26"
+    }
+   ],
+   "total_views": 8641,
+   "thumb": null
+  },
+  {
+   "v_id": "V-238",
+   "title": "염력 소녀 실사 참교육 22화 「꿇어 봐. 해보라고.」",
+   "title_full": "염력 소녀 실사 참교육 22화 「꿇어 봐. 해보라고.」 (인형탈 알바 갑질편; 실사, 가로 33.3 s, 세로판 있음)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 22,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 (23002) · 480p · two paid runs joined (gen 2 opens on gen 1's last frame) and trimmed: gen 1 v3 0-6.83 s and 7.0-20.21 s, gen 2 v3 20.5-31.125 s and 32.375 s-end (edit/first_cut_v3.json); KO/EN subtitles (6 lines), 11 impact sounds on the measured contacts (Mixkit fight set, Sonniss whoosh), Mixkit free track 「Rought and Ready」 from the first flick (its hit on the headless PANDA's belly wallop), Real-ESRGAN to 1920x1080, -14 LUFS; covers 2:3 and 3:2 drawn by ChatGPT (「꿇어 봐. 해보라고.」, project 「Domo 염력vs파장 그림」)",
+   "first_post_date": "2026-12-03",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-728",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgeTB5UhuRt/",
+     "post_date": "2026-12-03 13:42",
+     "views": 8000,
+     "read_date": "2026-12-05",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-760",
+     "url": "https://x.com/ramztd/status/2129416920722256328",
+     "post_date": "2026-12-06 12:25",
+     "views": 512,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-768",
+     "url": "https://www.threads.com/@ramg_td/post/DgoaOu1jauU",
+     "post_date": "2026-12-07 11:57",
+     "views": null,
+     "read_date": null,
+     "source": null
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-730",
+     "url": "https://www.facebook.com/reel/985158504334278",
+     "views": 22000,
+     "read_date": "2026-12-05"
+    }
+   ],
+   "total_views": 8512,
+   "thumb": null
+  },
+  {
+   "v_id": "V-236",
+   "title": "마지막 동전 한 닢",
+   "title_full": "마지막 동전 한 닢 (동전 한 닢 1화; Dreamina 실사 동전 눈높이 원테이크, 대사 없음, 가로 59 s, 세로판 있음)",
+   "series": "언니가 대신 간다",
+   "episode": 1,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 m2v · 480p · five kept takes chained by video references: p1 v2 (0-17.8 s), p1b v1, p2 v3 (two parts, its 8.42-9.2 s cut back into the kitchen left out, ending before the red can), p2e v1 (the re-made ending: button, unlabelled orange juice, the child); speed before scissors (p1 v2 3-11 s 1.2x, p1b 1.6-8.6 s 1.25x); music 「Silver Drift」 (Dreamina web AI 음악, MiniMax Music 3.0, 35; its spoken AI tag left out); edit first_cut at 24 fps, no subtitles, Real-ESRGAN to 1920x1080, -14 LUFS, 1-frame ChatGPT poster cover (3:2) on the X/Threads file, 9:16 version without a cover; 2,881 credits over 15 runs (CREDIT-LEDGER I-248 rows)",
+   "first_post_date": "2026-12-02",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-726",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Dgb--3ExlT5/",
+     "post_date": "2026-12-02 16:09",
+     "views": 8499,
+     "read_date": "2026-12-06",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-727",
+     "url": "https://www.facebook.com/reel/1479362020991780/",
+     "views": 58180,
+     "read_date": "2026-12-06"
+    }
+   ],
+   "total_views": 8499,
+   "thumb": null
+  },
+  {
+   "v_id": "V-199",
+   "title": "착호갑사 1화 「되돌아온 발자국」",
+   "title_full": "착호갑사 1화 「되돌아온 발자국」 (실사 사극 추격, 가로 37.4 s)",
+   "series": "착호갑사",
+   "episode": 1,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · take 30 s (spinning roll 6.92-8.08 cut) + glare 4 s + ending 4 s, Dreamina MiniMax Music 3.0 bed from the leap to the plunge, no subtitles, Real-ESRGAN x4plus to 1920x1080, end hold cut to 0.3 s, -14.0 LUFS, TP -1.6",
+   "first_post_date": "2026-11-17",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-546",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Df0zd9Eh4gH/",
+     "post_date": "2026-11-17 10:58",
+     "views": 7110,
+     "read_date": "2026-11-19",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-549",
+     "url": "https://x.com/ramztd/status/2122550045300216109",
+     "post_date": "2026-11-17 13:39",
+     "views": 1320,
+     "read_date": "2026-11-19",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-547",
+     "url": "https://www.facebook.com/reel/1131853283139863",
+     "views": 10476,
+     "read_date": "2026-11-19"
+    }
+   ],
+   "total_views": 8430,
+   "thumb": null
+  },
+  {
+   "v_id": "V-222",
+   "title": "데리러 왔는데 밥 먹고 감",
+   "title_full": "데리러 왔는데 밥 먹고 감 (Dreamina 실사 코미디, 가로 30.8 s, 세로판 있음)",
+   "series": "Dreamina 실사 단편",
+   "episode": null,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · two 16 s generations (272 each, user 「544 OK」): c1v4 (her noodles, the soup leaking through his neck bones) whole, c2v4 (zombies break in, one sweep fills the three vials) to 13.7 s; edit first_cut at 24 fps (no subtitles, no dialogue, one grade, 1.0 s still hold on the open-door wave), native sound only, Real-ESRGAN x4plus to 1920x1080, -14.9 LUFS, TP -1.9; cover drawn by ChatGPT",
+   "first_post_date": "2026-11-25",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-669",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgKDGNPO2_I/",
+     "post_date": "2026-11-25 16:59",
+     "views": 7354,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-725",
+     "url": "https://x.com/ramztd/status/2127782502131699754",
+     "post_date": "2026-12-02 00:10",
+     "views": 634,
+     "read_date": "2026-12-05",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-670",
+     "url": "https://www.facebook.com/reel/1623999145476271",
+     "views": 40512,
+     "read_date": "2026-11-28"
+    }
+   ],
+   "total_views": 7988,
+   "thumb": null
+  },
+  {
+   "v_id": "V-032",
+   "title": "람쥐썬더 자기소개",
+   "title_full": "람쥐썬더 자기소개 (Opus 5.5)",
+   "series": null,
+   "episode": null,
+   "tool": "own",
+   "made_on": "Claude (Opus 5.5)",
+   "first_post_date": "2026-10-10",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-085",
+     "url": "https://x.com/ramztd/status/2108759095671222601",
+     "post_date": "2026-10-10 12:18",
+     "views": 4800,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-086",
+     "url": "https://x.com/ramztd/status/2108876629649051992",
+     "post_date": "2026-10-10 20:05",
+     "views": 2600,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-126",
+     "url": "https://www.threads.com/@ramg_td/post/DeT8KwZFPoK",
+     "post_date": "2026-10-10 20:08",
+     "views": 104,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 7504,
+   "thumb": null
+  },
+  {
+   "v_id": "V-204",
+   "title": "아파트 경비원 할아버지 1화 「이중주차」",
+   "title_full": "아파트 경비원 할아버지 1화 「이중주차」 (Cuddler 실사 참교육, 가로 52.9 s)",
+   "series": "아파트 경비원 할아버지",
+   "episode": 1,
+   "tool": "Cuddler",
+   "made_on": "Cuddler Seedance 2.5 · 480p · v8 gen1 first half (318 cr) + v11 gen2 front and goodbye (278 cr) + v12b exit and booth tail (80 + 67 cr), three Cuddler Lyria 3 music cues (15 cr), KO/EN subtitles burned, Real-ESRGAN to 1920x1080, -14.5 LUFS, 3-frame ChatGPT cover at the head, 람쥐썬더 mark; X cut carries the Cuddler corner watermark, the others none; 9:16 Shorts cut on D: (aptguard_ep01_cut1_9x16.mp4, not in the pack)",
+   "first_post_date": "2026-11-20",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-576",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Df837hBuZBK/",
+     "post_date": "2026-11-20 14:12",
+     "views": 5326,
+     "read_date": "2026-11-22",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-622",
+     "url": "https://x.com/ramztd/status/2127257728926298395",
+     "post_date": "2026-11-30 13:25",
+     "views": 733,
+     "read_date": "2026-12-03",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-572",
+     "url": "https://www.youtube.com/shorts/FkgA3ffyJ34",
+     "post_date": "2026-11-20 10:16",
+     "views": 875,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-577",
+     "url": "https://www.facebook.com/reel/1773735900361544",
+     "views": 7954,
+     "read_date": "2026-11-22"
+    }
+   ],
+   "total_views": 6934,
+   "thumb": null
+  },
+  {
+   "v_id": "V-035",
+   "title": "그 김치의 비밀",
+   "title_full": "그 김치의 비밀 (뉴테이크 4편)",
+   "series": "뉴테이크 김치 막장",
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake · Wan 3.0 Prime (4 blocks 1080P + 1 retry 480P, unused) · cover ChatGPT · 49.3 s · 1080p · 9:16",
+   "first_post_date": "2026-10-15",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-113",
+     "url": "https://x.com/ramztd/status/2110717022443298957",
+     "post_date": "2026-10-15 21:58",
+     "views": 5079,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-111",
+     "url": "https://www.threads.com/@ramg_td/post/Deime8xFmpM",
+     "post_date": "2026-10-16",
+     "views": 81,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-112",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7697110812179270919",
+     "post_date": "2026-10-16",
+     "views": 13,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-182",
+     "url": "https://www.youtube.com/shorts/YDkruk8xxK4",
+     "post_date": "2026-10-23 11:00",
+     "views": 1560,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 6733,
+   "thumb": null
+  },
+  {
+   "v_id": "V-024",
+   "title": "주차 빌런이 진짜 빌런이 되면",
+   "title_full": "주차 빌런이 진짜 빌런이 되면 (빌런 시리즈 1화, 실사 30초)",
+   "series": "참교육맨",
+   "episode": 1,
+   "tool": "Domo",
+   "made_on": "Seedance 2.5 · 480p · 14 s + 16 s → edit 30 s · 9:16 · 1080p",
+   "first_post_date": "2026-10-11",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-051",
+     "url": "https://x.com/ramztd/status/2109138363894882620",
+     "post_date": "2026-10-11 13:25",
+     "views": 4636,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-128",
+     "url": "https://www.threads.com/@ramg_td/post/DeVzR9KDzPi",
+     "post_date": "2026-10-11 13:29",
+     "views": 33,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-091",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7695262340832431367",
+     "post_date": "2026-10-11 13:28",
+     "views": 239,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-177",
+     "url": "https://www.youtube.com/shorts/ICRQdi0xEzE",
+     "post_date": "2026-10-18 17:07",
+     "views": 1632,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 6540,
+   "thumb": null
+  },
+  {
+   "v_id": "V-203",
+   "title": "낫을 든 그림자 1화",
+   "title_full": "낫을 든 그림자 1화 (실사 추격, 가로 33.4 s)",
+   "series": "낫을 든 그림자",
+   "episode": 1,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · two takes (gen1 v2 0-19 s, gen2 v3 19-36 s) trimmed at four flat stretches, no music (the takes' own sound), no end hold, Real-ESRGAN x4plus to 1920x1080, -14.4 LUFS, TP -2.1",
+   "first_post_date": "2026-11-19",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-567",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/Df6Opq-hbK-/",
+     "post_date": "2026-11-19 13:32",
+     "views": 4364,
+     "read_date": "2026-11-21",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-569",
+     "url": "https://x.com/ramztd/status/2123277290138415345",
+     "post_date": "2026-11-19 13:48",
+     "views": 1318,
+     "read_date": "2026-11-21",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-568",
+     "url": "https://www.facebook.com/reel/2023234361696793",
+     "views": 13511,
+     "read_date": "2026-11-21"
+    }
+   ],
+   "total_views": 5682,
+   "thumb": null
+  },
+  {
+   "v_id": "V-009",
+   "title": "은설 EP.01 한강을 얼리며 건너다",
+   "title_full": "은설 EP.01 한강을 얼리며 건너다",
+   "series": "은설",
+   "episode": 1,
+   "tool": "Pollo",
+   "made_on": "Pollo · 15 s · 6 shots",
+   "first_post_date": "2026-09-20",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-019",
+     "url": "https://x.com/ramztd/status/2101535403824337134",
+     "post_date": "2026-09-20 13:54",
+     "views": 5300,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-015",
+     "url": "https://www.threads.com/@ramg_td/post/DdfxuucjYfR",
+     "post_date": "2026-09-20",
+     "views": 115,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 5415,
+   "thumb": null
+  },
+  {
+   "v_id": "V-037",
+   "title": "그 봉투의 결과",
+   "title_full": "그 봉투의 결과 (뉴테이크 5편)",
+   "series": "뉴테이크 김치 막장",
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake · Wan 3.0 Prime 1080P (19 runs, 3,852 cr incl. 504 discarded) · cover ChatGPT · 83.2 s · 1080p · 9:16",
+   "first_post_date": "2026-10-17",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-165",
+     "url": "https://x.com/ramztd/status/2111427043711914139",
+     "post_date": "2026-10-17 21:00",
+     "views": 2440,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-167",
+     "url": "https://www.threads.com/@ramg_td/post/DemE4ZAj6dA",
+     "post_date": "2026-10-17 21:11",
+     "views": 128,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-168",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7697608938551840016",
+     "post_date": "2026-10-17 21:16",
+     "views": 850,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-183",
+     "url": "https://www.youtube.com/shorts/yHfSi0vsfbo",
+     "post_date": "2026-10-24 11:00",
+     "views": 1951,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 5369,
+   "thumb": null
+  },
+  {
+   "v_id": "V-145",
+   "title": "퇴근길",
+   "title_full": "퇴근길 (국밥집 알바 EP.03, 실사 액션 45.5 s, 세로)",
+   "series": "국밥집 알바",
+   "episode": 3,
+   "tool": "Newtake",
+   "made_on": "Newtake MCP Seedance 2.5 (Draft 480p, Real-ESRGAN at the edit)",
+   "first_post_date": "2026-11-12",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-510",
+     "url": "https://x.com/ramztd/status/2120865946688782783",
+     "post_date": "2026-11-12 22:07",
+     "views": 575,
+     "read_date": "2026-11-17",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-531",
+     "url": "https://www.threads.com/@ramg_td/post/DfyHZ9gj6aJ",
+     "post_date": "2026-11-16 09:56",
+     "views": 43,
+     "read_date": "2026-11-18",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-480",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7707079426755857672",
+     "post_date": "2026-11-12 09:44",
+     "views": 812,
+     "read_date": "2026-11-14",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-504",
+     "url": "https://www.youtube.com/shorts/MGbVQlU1pNw",
+     "post_date": "2026-11-12 10:15",
+     "views": 3756,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 5186,
+   "thumb": null
+  },
+  {
+   "v_id": "V-022",
+   "title": "고양이 낚시 — 참치 로데오",
+   "title_full": "고양이 낚시 — 참치 로데오 (도모 고양이 1편)",
+   "series": null,
+   "episode": null,
+   "tool": "Domo",
+   "made_on": "Seedance 2.5 · 480p · 15 s × 3 runs → montage 14.3 s · 9:16",
+   "first_post_date": "2026-10-06",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-049",
+     "url": "https://x.com/ramztd/status/2107272718970442144",
+     "post_date": "2026-10-06 09:52",
+     "views": 4463,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-123",
+     "url": "https://www.threads.com/@ramg_td/post/DeIiuM5jXkB",
+     "post_date": "2026-10-06 09:54",
+     "views": 21,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-079",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7693351502663994631",
+     "post_date": "2026-10-06 09:53",
+     "views": 625,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 5109,
+   "thumb": null
+  },
+  {
+   "v_id": "V-209",
+   "title": "모래시계 1화 「멈춘 시간」",
+   "title_full": "모래시계 1화 「멈춘 시간」 (Dreamina 실사 판타지, 가로 38.7 s)",
+   "series": "수호천사",
+   "episode": 1,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · cuts c3 (85), c4 take 2 (85), c5 colour (255), c6 colour (102), c7 8 s (136) with the opening (truck, street, her) and the shove (v6a2 take 1) from earlier takes, edit tight_v10 (fight trimmed, the flight to the rooftop kept), MiniMax Music 3.0 「Frozen Moment」 (35) laid on the time stop, the fight and the ending, Real-ESRGAN x4plus to 1920x1080, -14.9 LUFS, TP -1.5",
+   "first_post_date": "2026-11-22",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-605",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgCUtxvuaLT/",
+     "post_date": "2026-11-22 16:59",
+     "views": 4852,
+     "read_date": "2026-11-24",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-629",
+     "url": "https://x.com/ramztd/status/2126934275283112252",
+     "post_date": "2026-11-29 16:00",
+     "views": 18,
+     "read_date": "2026-11-29",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-606",
+     "url": "https://www.facebook.com/reel/1772517700503691/",
+     "views": 10710,
+     "read_date": "2026-11-24"
+    }
+   ],
+   "total_views": 4870,
+   "thumb": null
+  },
+  {
+   "v_id": "V-021",
+   "title": "낚시 — 참치가 사람을 낚다",
+   "title_full": "낚시 — 참치가 사람을 낚다 (도모 기본형 1편)",
+   "series": null,
+   "episode": null,
+   "tool": "Domo",
+   "made_on": "Seedance 2.5 · 480p · 15 s · 9:16",
+   "first_post_date": "2026-10-05",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-073",
+     "url": "https://x.com/ramztd/status/2106955378353430916",
+     "post_date": "2026-10-05 12:51",
+     "views": 3900,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-121",
+     "url": "https://www.threads.com/@ramg_td/post/DeGSxYoDelC",
+     "post_date": "2026-10-05 12:56",
+     "views": 26,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-075",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7693026866709531912",
+     "post_date": "2026-10-05 12:53",
+     "views": 776,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 4702,
+   "thumb": null
+  },
+  {
+   "v_id": "V-218",
+   "title": "AI 안경 의사",
+   "title_full": "AI 안경 의사 (Dreamina 실사 코미디, 가로 56.2 s, 세로판 있음)",
+   "series": "AI 안경 의사",
+   "episode": null,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · four cuts, one generation each: 포크 (255), 전기 쇼크 v8 (238), 자는 청년 (255), 경찰 (204); glasses-view text burned per take, edit first_cut (KO/EN subtitles, one grade, 0.8 s hold), MiniMax Music 3.0 「Steady Vigil」 (35) ended before its spoken AI tag, Real-ESRGAN x4plus to 1920x1080, -14.4 LUFS, TP -2.0; cover drawn by ChatGPT",
+   "first_post_date": "2026-11-24",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-654",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgGkvh0O_LK/",
+     "post_date": "2026-11-24 08:35",
+     "views": 3604,
+     "read_date": "2026-11-26",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-657",
+     "url": "https://x.com/ramztd/status/2125010512861855780",
+     "post_date": "2026-11-24 08:36",
+     "views": 933,
+     "read_date": "2026-11-26",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-655",
+     "url": "https://www.facebook.com/reel/2036931100321189",
+     "views": 2388,
+     "read_date": "2026-11-26"
+    }
+   ],
+   "total_views": 4537,
+   "thumb": null
+  },
+  {
+   "v_id": "V-023",
+   "title": "호랑이 라이더 vs 일진 지네 괴인",
+   "title_full": "호랑이 라이더 vs 일진 지네 괴인 (실사 특촬 30초)",
+   "series": null,
+   "episode": null,
+   "tool": "Domo",
+   "made_on": "Seedance 2.5 · 480p · 8 s + 22 s → edit 30 s · 9:16",
+   "first_post_date": "2026-10-09",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-050",
+     "url": "https://x.com/ramztd/status/2108464207037702347",
+     "post_date": "2026-10-09 16:46",
+     "views": 3973,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-125",
+     "url": "https://www.threads.com/@ramg_td/post/DeRBnMsDrHh",
+     "post_date": "2026-10-09 16:57",
+     "views": 34,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-084",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7694574011765820690",
+     "post_date": "2026-10-09 16:56",
+     "views": 525,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 4532,
+   "thumb": null
+  },
+  {
+   "v_id": "V-168",
+   "title": "술취한 진상, 제압했습니다.",
+   "title_full": "술취한 진상, 제압했습니다. (국밥집 알바 EP.04, 실사 액션 31 s, 세로)",
+   "series": "국밥집 알바",
+   "episode": 4,
+   "tool": "Newtake",
+   "made_on": "Newtake MCP Seedance 2.5 720P (one 30 s take, v6)",
+   "first_post_date": "2026-11-14",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-590",
+     "url": "https://x.com/ramztd/status/2123717059997782195",
+     "post_date": "2026-11-20 18:56",
+     "views": 1644,
+     "read_date": "2026-11-24",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-589",
+     "url": "https://www.threads.com/@ramg_td/post/Df9X8roH80C",
+     "post_date": "2026-11-20 18:51",
+     "views": 89,
+     "read_date": "2026-11-25",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-481",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7708218598510169345",
+     "post_date": "2026-11-15 11:24",
+     "views": 857,
+     "read_date": "2026-11-18",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-516",
+     "url": "https://www.youtube.com/shorts/ukPfQ2oHNvA",
+     "post_date": "2026-11-14 12:04",
+     "views": 1773,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 4363,
+   "thumb": null
+  },
+  {
+   "v_id": "V-038",
+   "title": "새벽 3시마다 덤벨 떨구는 윗집",
+   "title_full": "새벽 3시마다 덤벨 떨구는 윗집 (빌런 시리즈 3화, 참교육맨, 층간소음)",
+   "series": "참교육맨",
+   "episode": 3,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p",
+   "first_post_date": "2026-10-15",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-114",
+     "url": "https://x.com/ramztd/status/2110580522586186011",
+     "post_date": "2026-10-15 12:56",
+     "views": 2468,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-109",
+     "url": "https://www.threads.com/@ramg_td/post/DegGEeVFbfn",
+     "post_date": "2026-10-15",
+     "views": 26,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-108",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7696745654420245778",
+     "post_date": "2026-10-15",
+     "views": 5,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-181",
+     "url": "https://www.youtube.com/shorts/R3NaxCZLkpI",
+     "post_date": "2026-10-22 11:00",
+     "views": 1754,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 4253,
+   "thumb": null
+  },
+  {
+   "v_id": "V-072",
+   "title": "두 엄마",
+   "title_full": "두 엄마 (뉴테이크 6편)",
+   "series": "뉴테이크 김치 막장",
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake",
+   "first_post_date": "2026-10-25",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-247",
+     "url": "https://x.com/ramztd/status/2114141586489802983",
+     "post_date": "2026-10-25 08:46",
+     "views": 1748,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-242",
+     "url": "https://www.threads.com/@ramg_td/post/De5YJBljDh6",
+     "post_date": "2026-10-25 09:05",
+     "views": 307,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-241",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7700388531549523208",
+     "post_date": "2026-10-25 09:00",
+     "views": 7,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-190",
+     "url": "https://www.youtube.com/shorts/6ZPKD8o0flI",
+     "post_date": "2026-10-25 11:00",
+     "views": 2185,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 4247,
+   "thumb": null
+  },
+  {
+   "v_id": "V-084",
+   "title": "김장 대결",
+   "title_full": "김장 대결 (뉴테이크 7편)",
+   "series": "뉴테이크 김치 막장",
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake · Wan 3.0 Prime 1080P · 11 generations, 3,564 cr",
+   "first_post_date": "2026-10-27",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-322",
+     "url": "https://x.com/ramztd/status/2116031374582751722",
+     "post_date": "2026-10-30 13:56",
+     "views": 781,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-262",
+     "url": "https://www.threads.com/@ramg_td/post/De-v-ehHEcH",
+     "post_date": "2026-10-27 11:10",
+     "views": 117,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-323",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7702326283656563975",
+     "post_date": "2026-10-30 14:19",
+     "views": 115,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-246",
+     "url": "https://www.youtube.com/shorts/RwQRxZwsk7E",
+     "post_date": "2026-10-27 10:57",
+     "views": 3169,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 4182,
+   "thumb": null
+  },
+  {
+   "v_id": "V-058",
+   "title": "Manus 광고 \"Manus 무료 크레딧 1,000까지!\"",
+   "title_full": "Manus 광고 \"Manus 무료 크레딧 1,000까지!\" (YTH/ManusAI deal 2)",
+   "series": null,
+   "episode": null,
+   "tool": "own",
+   "made_on": "ManusAI",
+   "first_post_date": "2026-10-16",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-159",
+     "url": "https://x.com/ramztd/status/2110928134543687785",
+     "post_date": "2026-10-16 11:57",
+     "views": 3911,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3911,
+   "thumb": null
+  },
+  {
+   "v_id": "V-036",
+   "title": "넾다세일 AI 광고 \"넾, 다 드리겠습니다!\"",
+   "title_full": "넾다세일 AI 광고 \"넾, 다 드리겠습니다!\"",
+   "series": "협찬·광고",
+   "episode": null,
+   "tool": "own",
+   "made_on": "ZCRE · Seedance 2.5 × 2 (13 s, 720p) → ByteDance upscale 1080×1920 · edit 28.9 s · 9:16",
+   "first_post_date": "2026-10-14",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-116",
+     "url": "https://x.com/ramztd/status/2110351951825433014",
+     "post_date": "2026-10-14 21:48",
+     "views": 3650,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3650,
+   "thumb": null
+  },
+  {
+   "v_id": "V-041",
+   "title": "람쥐썬더 폰으로 춤 찍기",
+   "title_full": "람쥐썬더 폰으로 춤 찍기 (Pollo 협업 #5-2)",
+   "series": "람쥐썬더 Recast 바이럴",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo Recast template Duo Dance Cam 480p (P2 cmvb9m3ny1h1h1257z1sdwdcs), Ramz + striped buddy",
+   "first_post_date": "2026-10-20",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-142",
+     "url": "https://x.com/ramztd/status/2112338445763010881",
+     "post_date": "2026-10-20 09:21",
+     "views": 3519,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-222",
+     "url": "https://www.threads.com/@ramg_td/post/Des5X5AnfsG",
+     "post_date": "2026-10-20 12:52",
+     "views": 29,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3548,
+   "thumb": null
+  },
+  {
+   "v_id": "V-010",
+   "title": "은설 EP.02 을지로 골목 액션",
+   "title_full": "은설 EP.02 을지로 골목 액션",
+   "series": "은설",
+   "episode": 2,
+   "tool": "Pollo",
+   "made_on": "Pollo · 15 s · 5 shots",
+   "first_post_date": "2026-09-20",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-057",
+     "url": "https://x.com/ramztd/status/2101620291223089438",
+     "post_date": "2026-09-20 19:31",
+     "views": 3300,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-017",
+     "url": "https://www.threads.com/@ramg_td/post/DdgYxzhjixV",
+     "post_date": "2026-09-20",
+     "views": 168,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3468,
+   "thumb": null
+  },
+  {
+   "v_id": "V-202",
+   "title": "숏드라마 1화 「요구르트 안 주는 날」",
+   "title_full": "숏드라마 1화 「요구르트 안 주는 날」 (Cuddler 스폿라이트 #03 출품작, 실사, 가로 90.6 s)",
+   "series": "Cuddler 숏드라마",
+   "episode": 1,
+   "tool": "Cuddler",
+   "made_on": "Cuddler Director · Seedance 2.5 · 720p · 8 sections (2,922 cr), edit-only fixes (no reshoot, user 11-17 \"더 뽑으려고 하지말고 편집으로 좀 고치자\"), five Cuddler Lyria 3 music cues (25 cr), KO/EN subtitles burned, lanczos to 1920x1080, -14.8 LUFS after the pack, 람쥐썬더 mark; X cut carries the Cuddler corner watermark, the others none",
+   "first_post_date": "2026-11-18",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-558",
+     "url": "https://x.com/ramztd/status/2122873251655512256",
+     "post_date": "2026-11-18 11:03",
+     "views": 1477,
+     "read_date": "2026-11-22",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-560",
+     "url": "https://www.youtube.com/shorts/nDKKtq7HX6w",
+     "post_date": "2026-11-18 11:42",
+     "views": 1905,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3382,
+   "thumb": null
+  },
+  {
+   "v_id": "V-074",
+   "title": "\"우리 애는 안 물어요\"",
+   "title_full": "\"우리 애는 안 물어요\" (빌런 시리즈 4화, 참교육맨, 목줄)",
+   "series": "참교육맨",
+   "episode": 4,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p",
+   "first_post_date": "2026-10-19",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-207",
+     "url": "https://x.com/ramztd/status/2112107530755387845",
+     "post_date": "2026-10-19 18:04",
+     "views": 1171,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-209",
+     "url": "https://www.threads.com/@ramg_td/post/DesnD3tjRQ7",
+     "post_date": "2026-10-20 10:08",
+     "views": 22,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-210",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7698550687029923090",
+     "post_date": "2026-10-20 10:08",
+     "views": 63,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-206",
+     "url": "https://www.youtube.com/shorts/kpAIzA7KMOc",
+     "post_date": "2026-10-26 12:24",
+     "views": 1947,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3203,
+   "thumb": null
+  },
+  {
+   "v_id": "V-011",
+   "title": "KTX × 수묵",
+   "title_full": "KTX × 수묵",
+   "series": null,
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo · 15 s",
+   "first_post_date": "2026-09-22",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-059",
+     "url": "https://x.com/ramztd/status/2102262284668326366",
+     "post_date": "2026-09-22 14:02",
+     "views": 3200,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3200,
+   "thumb": null
+  },
+  {
+   "v_id": "V-027",
+   "title": "커피 반 마시고 환불하라던 진상",
+   "title_full": "커피 반 마시고 환불하라던 진상 (빌런 시리즈 2화, 참교육맨, 실사 35초)",
+   "series": "참교육맨",
+   "episode": 2,
+   "tool": "Domo",
+   "made_on": "Seedance 2.5 · 480p · 14 s + 16 s → edit 34.8 s · 9:16 · 1080p",
+   "first_post_date": "2026-10-13",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-093",
+     "url": "https://x.com/ramztd/status/2109826213120492016",
+     "post_date": "2026-10-13 10:59",
+     "views": 2526,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-095",
+     "url": "https://www.threads.com/@ramg_td/post/DeasGB4H65l",
+     "post_date": "2026-10-13 11:02",
+     "views": null,
+     "read_date": null,
+     "source": null
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-096",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7696167817007222034",
+     "post_date": "2026-10-13 11:01",
+     "views": 0,
+     "read_date": "2026-10-16",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-178",
+     "url": "https://www.youtube.com/shorts/Bs1tGpjTQNk",
+     "post_date": "2026-10-19 11:00",
+     "views": 618,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3144,
+   "thumb": null
+  },
+  {
+   "v_id": "V-040",
+   "title": "람쥐썬더 Smalltown Boy 앞발 쾅",
+   "title_full": "람쥐썬더 Smalltown Boy 앞발 쾅 (Pollo 협업 #5-1)",
+   "series": "람쥐썬더 Recast 바이럴",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo Recast template Silly Face Dance 720p (S3 cmvbrxgra2ud512nftptgtgm1), bolt-tail Ramz + 청설모",
+   "first_post_date": "2026-10-20",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-141",
+     "url": "https://x.com/ramztd/status/2112453770189689240",
+     "post_date": "2026-10-20 17:00",
+     "views": 3089,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-232",
+     "url": "https://www.threads.com/@ramg_td/post/Dex2Ov_jYwR",
+     "post_date": "2026-10-22 10:55",
+     "views": 40,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-233",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7699311948868930824",
+     "post_date": "2026-10-22 11:22",
+     "views": 6,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3135,
+   "thumb": null
+  },
+  {
+   "v_id": "V-223",
+   "title": "좀비 세상에도 배달은 온다",
+   "title_full": "좀비 세상에도 배달은 온다 (Dreamina 실사 코미디, 가로 37.7 s, 세로판 있음)",
+   "series": "Dreamina 실사 단편",
+   "episode": null,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · five generations: c0v5 food-commercial montage (6 s, 102), c4v6 zombie inserts (4 s, 68; shots 1-3 used, shot 4 dropped for blood), c1v4 shutter reveal (6 s, 102; 3.72-6.04 s used), c2v4 chase (15 s, 255; sped 1.1x), c3v4 delivery (16 s, 272; the cracked-phone shot zoomed past a made-up word); edit first_cut at 24 fps (no subtitles, no dialogue, one grade, no end hold), the takes' own sound plus 「Surf Chase」 (Dreamina web AI 음악, MiniMax Music 3.0, 35) from the eye insert with its drop on the first chase frame, Real-ESRGAN x4plus to 1920x1080, -14.3 LUFS, TP -3.3; cover drawn by ChatGPT (2:3 and 3:2)",
+   "first_post_date": "2026-11-26",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-678",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgM8wpzQDNc/",
+     "post_date": "2026-11-26 20:01",
+     "views": 2501,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    },
+    {
+     "channel": "X",
+     "post_id": "P-755",
+     "url": "https://x.com/ramztd/status/2129205904918929627",
+     "post_date": "2026-12-05 22:27",
+     "views": 617,
+     "read_date": "2026-12-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-679",
+     "url": "https://www.facebook.com/reel/2540605489753943",
+     "views": 5187,
+     "read_date": "2026-11-28"
+    }
+   ],
+   "total_views": 3118,
+   "thumb": null
+  },
+  {
+   "v_id": "V-002",
+   "title": "도플갱어 복도",
+   "title_full": "도플갱어 복도 (K드라마 2편)",
+   "series": "K드라마",
+   "episode": null,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 15 s",
+   "first_post_date": "2026-09-06",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-002",
+     "url": "https://x.com/ramztd/status/2096335716284596271",
+     "post_date": "2026-09-06 05:32",
+     "views": 3100,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3100,
+   "thumb": null
+  },
+  {
+   "v_id": "V-006",
+   "title": "SF 아머병사 외계충 포위",
+   "title_full": "SF 아머병사 외계충 포위",
+   "series": null,
+   "episode": null,
+   "tool": "Domo",
+   "made_on": "DomoAI · 15 s",
+   "first_post_date": "2026-09-13",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-005",
+     "url": "https://x.com/ramztd/status/2098995602650701911",
+     "post_date": "2026-09-13 13:42",
+     "views": 3100,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3100,
+   "thumb": null
+  },
+  {
+   "v_id": "V-085",
+   "title": "AI 액션 실패작, 크레딧 1,680 날림",
+   "title_full": "AI 액션 실패작, 크레딧 1,680 날림 (학교 참교육 1화 웹툰·애니 시도 모음)",
+   "series": "학교 참교육",
+   "episode": 1,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · 20 generations, 1,680 cr",
+   "first_post_date": "2026-10-26",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-268",
+     "url": "https://x.com/ramztd/status/2114595586712424511",
+     "post_date": "2026-10-26",
+     "views": 2889,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-275",
+     "url": "https://www.threads.com/@ramg_td/post/DfD7SlIFGK3",
+     "post_date": "2026-10-29 11:23",
+     "views": 150,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 3039,
+   "thumb": null
+  },
+  {
+   "v_id": "V-029",
+   "title": "가을 애니",
+   "title_full": "가을 애니 (애니 버전)",
+   "series": null,
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo",
+   "first_post_date": "2026-09-24",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-061",
+     "url": "https://x.com/ramztd/status/2103014720496382243",
+     "post_date": "2026-09-24 15:52",
+     "views": 2900,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2900,
+   "thumb": null
+  },
+  {
+   "v_id": "V-095",
+   "title": "이 결혼 반대야",
+   "title_full": "이 결혼 반대야 (뉴테이크 8화, 예식장 난입)",
+   "series": "뉴테이크 김치 막장",
+   "episode": 8,
+   "tool": "Newtake",
+   "made_on": "Wan 3.0 Prime",
+   "first_post_date": "2026-10-29",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-346",
+     "url": "https://x.com/ramztd/status/2116749573146427737",
+     "post_date": "2026-11-01 13:30",
+     "views": 377,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-279",
+     "url": "https://www.threads.com/@ramg_td/post/DfENGr_lxH8",
+     "post_date": "2026-10-29 14:03",
+     "views": 62,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-277",
+     "url": "https://www.youtube.com/shorts/3aaslAulBGo",
+     "post_date": "2026-10-29 13:51",
+     "views": 2241,
+     "read_date": "2026-12-09",
+     "source": "yt-dlp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2680,
+   "thumb": null
+  },
+  {
+   "v_id": "V-086",
+   "title": "무료 3D 에셋 사이트",
+   "title_full": "무료 3D 에셋 사이트 (정보 릴스 + 스레드 이미지판 9장, @ramg_td)",
+   "series": "람쥐썬더 정보 릴스·카드뉴스",
+   "episode": null,
+   "tool": "own",
+   "made_on": "branding reel-info",
+   "first_post_date": "2026-10-30",
+   "posts": [
+    {
+     "channel": "TH",
+     "post_id": "P-321",
+     "url": "https://www.threads.com/@ramg_td/post/DfGmR6WoCFz",
+     "post_date": "2026-10-30 12:17",
+     "views": 2633,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2633,
+   "thumb": null
+  },
+  {
+   "v_id": "V-111",
+   "title": "할로윈 추격극",
+   "title_full": "할로윈 추격극 (Pollo 유료 협업 #6 Kling 4.0, pollo-kling-6)",
+   "series": "Pollo 유료 협업",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo · Kling 4.0 · 720p 16:9 (30 s take + 5 s inserts, 760 cr in all for both films)",
+   "first_post_date": "2026-10-31",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-337",
+     "url": "https://x.com/ramztd/status/2116364663076376774",
+     "post_date": "2026-10-31 12:00",
+     "views": 2467,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2467,
+   "thumb": null
+  },
+  {
+   "v_id": "V-126",
+   "title": "대파 추격 할머니",
+   "title_full": "대파 추격 할머니 (Pollo 유료 협업 #7 AI 인플루언서, pollo-influencer-7)",
+   "series": "Pollo 유료 협업",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo · AI Influencer (2 characters) + Recast Invisible Motorbike Chase Pro 480p 16 s, upscaled 1920x1080",
+   "first_post_date": "2026-11-05",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-385",
+     "url": "https://x.com/ramztd/status/2118195757492867248",
+     "post_date": "2026-11-05 13:16",
+     "views": 2368,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2368,
+   "thumb": null
+  },
+  {
+   "v_id": "V-130",
+   "title": "국밥값",
+   "title_full": "국밥값 (국밥집 알바 EP.02, 실사 액션 84 s, 16:9 + 세로)",
+   "series": "국밥집 알바",
+   "episode": 2,
+   "tool": "Newtake",
+   "made_on": "Newtake MCP Seedance 2.5",
+   "first_post_date": "2026-11-05",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-379",
+     "url": "https://x.com/ramztd/status/2118154519901290986",
+     "post_date": "2026-11-05 10:32",
+     "views": null,
+     "read_date": null,
+     "source": null
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-375",
+     "url": "https://www.threads.com/@ramg_td/post/DfV0P1Lj3cH",
+     "post_date": "2026-11-05 10:08",
+     "views": null,
+     "read_date": null,
+     "source": null
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-376",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7704489540479700242",
+     "post_date": "2026-11-05 10:14",
+     "views": 492,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-377",
+     "url": "https://www.youtube.com/shorts/9i48DCf0y1A",
+     "post_date": "2026-11-05 10:15",
+     "views": 1812,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "YT",
+     "post_id": "P-378",
+     "url": "https://www.youtube.com/watch?v=YQOKS_M62Og",
+     "post_date": "2026-11-05 09:59",
+     "views": null,
+     "read_date": null,
+     "source": null
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2304,
+   "thumb": null
+  },
+  {
+   "v_id": "V-031",
+   "title": "K-Pop 챌린지 참가작",
+   "title_full": "K-Pop 챌린지 참가작",
+   "series": null,
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo",
+   "first_post_date": "2026-10-02",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-068",
+     "url": "https://x.com/ramztd/status/2105907027860246604",
+     "post_date": "2026-10-02 15:25",
+     "views": 2300,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2300,
+   "thumb": null
+  },
+  {
+   "v_id": "V-102",
+   "title": "맞다이",
+   "title_full": "맞다이 (소년만화 싸움 절정, 남자 라이벌 듀오 1장면)",
+   "series": "소년만화 싸움 절정",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-10-30",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-328",
+     "url": "https://x.com/ramztd/status/2116148446013038719",
+     "post_date": "2026-10-30 21:41",
+     "views": 1289,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-294",
+     "url": "https://www.threads.com/@ramg_td/post/DfJXCaXjj0J",
+     "post_date": "2026-10-31 14:03",
+     "views": 40,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-342",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7703137974984248582",
+     "post_date": "2026-11-01 18:49",
+     "views": 790,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2119,
+   "thumb": null
+  },
+  {
+   "v_id": "V-221",
+   "title": "잉크 지도 제작자 1화",
+   "title_full": "잉크 지도 제작자 1화 (Pollo Story Video, Jojo 8번)",
+   "series": "Pollo 유료 협업",
+   "episode": 1,
+   "tool": "Pollo",
+   "made_on": "Pollo",
+   "first_post_date": "2026-11-26",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-673",
+     "url": "https://x.com/ramztd/status/2125726503292043507",
+     "post_date": "2026-11-26 08:01",
+     "views": 2110,
+     "read_date": "2026-11-28",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2110,
+   "thumb": null
+  },
+  {
+   "v_id": "V-008",
+   "title": "서울 변환 1편 남산 거대 고양이",
+   "title_full": "서울 변환 1편 남산 거대 고양이",
+   "series": null,
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo · 15 s",
+   "first_post_date": "2026-09-19",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-058",
+     "url": "https://x.com/ramztd/status/2101225121801179383",
+     "post_date": "2026-09-19 17:21",
+     "views": 2100,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2100,
+   "thumb": null
+  },
+  {
+   "v_id": "V-026",
+   "title": "디렉팅 컷 · 출연진 인터뷰",
+   "title_full": "디렉팅 컷 · 출연진 인터뷰 (뉴테이크 3편)",
+   "series": "뉴테이크 김치 막장",
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake · Wan 3.0 Prime (5 interview takes, 720P) + Eleven Music V3 BGM · 71.9 s · 1080p · 9:16",
+   "first_post_date": "2026-10-12",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-053",
+     "url": "https://x.com/ramztd/status/2109516593076253089",
+     "post_date": "2026-10-12 14:28",
+     "views": 1900,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-055",
+     "url": "https://www.threads.com/@ramg_td/post/DeYfC28kRn3",
+     "post_date": "2026-10-12 14:30",
+     "views": null,
+     "read_date": null,
+     "source": null
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-056",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7695649514228600071",
+     "post_date": "2026-10-12 14:30",
+     "views": 198,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 2098,
+   "thumb": null
+  },
+  {
+   "v_id": "V-012",
+   "title": "느와르 마지막 손님",
+   "title_full": "느와르 마지막 손님",
+   "series": null,
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo · 30 s",
+   "first_post_date": "2026-09-26",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-065",
+     "url": "https://x.com/ramztd/status/2103792060088095053",
+     "post_date": "2026-09-26 19:21",
+     "views": 1900,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1900,
+   "thumb": null
+  },
+  {
+   "v_id": "V-028",
+   "title": "츄르는 못참는다옹",
+   "title_full": "츄르는 못참는다옹 (고양이 여럿, 츄르 하나)",
+   "series": null,
+   "episode": null,
+   "tool": "Domo",
+   "made_on": "DomoAI",
+   "first_post_date": "2026-10-08",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-080",
+     "url": "https://x.com/ramztd/status/2108021155340943776",
+     "post_date": "2026-10-08 11:26",
+     "views": 1300,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-124",
+     "url": "https://www.threads.com/@ramg_td/post/DeN3HokDDSN",
+     "post_date": "2026-10-08 11:28",
+     "views": 39,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-082",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7694118015331208455",
+     "post_date": "2026-10-08 11:27",
+     "views": 511,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1850,
+   "thumb": null
+  },
+  {
+   "v_id": "V-112",
+   "title": "영상·음성 작업용 무료 도구 4곳",
+   "title_full": "영상·음성 작업용 무료 도구 4곳 (정보 릴스 + 함정 2곳, @ramg_td)",
+   "series": "람쥐썬더 정보 릴스·카드뉴스",
+   "episode": null,
+   "tool": "own",
+   "made_on": "branding reel-info",
+   "first_post_date": "2026-10-31",
+   "posts": [
+    {
+     "channel": "TH",
+     "post_id": "P-336",
+     "url": "https://www.threads.com/@ramg_td/post/DfJWugGoINz",
+     "post_date": "2026-10-31 14:00",
+     "views": 1838,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1838,
+   "thumb": null
+  },
+  {
+   "v_id": "V-092",
+   "title": "작전명: 도토리",
+   "title_full": "작전명: 도토리 (람쥐썬더 영화 명장면 1편, 금고 잠입)",
+   "series": "람쥐썬더 영화 명장면",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-10-27",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-263",
+     "url": "https://x.com/ramztd/status/2115055999589773821",
+     "post_date": "2026-10-27 21:20",
+     "views": 1746,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-265",
+     "url": "https://www.threads.com/@ramg_td/post/De_4ReoDuvB",
+     "post_date": "2026-10-27 21:42",
+     "views": 52,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1798,
+   "thumb": null
+  },
+  {
+   "v_id": "V-020",
+   "title": "벌초",
+   "title_full": "벌초",
+   "series": null,
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake · 46 s · 16:9",
+   "first_post_date": "2026-09-08",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-044",
+     "url": "https://x.com/ramztd/status/2097153381613908080",
+     "post_date": "2026-09-08 11:41",
+     "views": 1700,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1700,
+   "thumb": null
+  },
+  {
+   "v_id": "V-148",
+   "title": "무너지는 고가도로 1편",
+   "title_full": "무너지는 고가도로 1편 (은발 주인공, 좀비 재난 액션 28.5 s, 16:9)",
+   "series": "은발 주인공 재난 액션",
+   "episode": null,
+   "tool": "좀비",
+   "made_on": "Pollo · Seedance 2.5 · 480p · 30 s one generation (v7 take 3, 270 cr), trimmed at its own cuts, Real-ESRGAN to 1080p",
+   "first_post_date": "2026-11-07",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-427",
+     "url": "https://x.com/ramztd/status/2118986832797130814",
+     "post_date": "2026-11-07 17:40",
+     "views": 1101,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-450",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7706090548230245639",
+     "post_date": "2026-11-09 17:47",
+     "views": 540,
+     "read_date": "2026-11-12",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-477",
+     "url": "https://www.facebook.com/reel/2550179758793931/",
+     "views": 12476,
+     "read_date": "2026-11-18"
+    }
+   ],
+   "total_views": 1641,
+   "thumb": null
+  },
+  {
+   "v_id": "V-030",
+   "title": "추풍낙엽 청소부",
+   "title_full": "추풍낙엽 청소부 (반실사 버전)",
+   "series": null,
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo",
+   "first_post_date": "2026-09-25",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-063",
+     "url": "https://x.com/ramztd/status/2103310535525892447",
+     "post_date": "2026-09-25 11:28",
+     "views": 1600,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1600,
+   "thumb": null
+  },
+  {
+   "v_id": "V-164",
+   "title": "마지막 구조 헬기 2편",
+   "title_full": "마지막 구조 헬기 2편 (은발 주인공, 좀비 재난 액션 33.9 s, 16:9)",
+   "series": "은발 주인공 재난 액션",
+   "episode": null,
+   "tool": "좀비",
+   "made_on": "Pollo · Seedance 2.5 · 480p · take 2 (v3, 30 s, 270 cr) 0-27.4 s + an 8 s ending insert (72 cr), four slow stretches sped x1.25-1.3, Real-ESRGAN to 1080p",
+   "first_post_date": "2026-11-08",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-475",
+     "url": "https://x.com/ramztd/status/2119399149460435154",
+     "post_date": "2026-11-08 20:58",
+     "views": 843,
+     "read_date": "2026-11-17",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-451",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7707467692705402130",
+     "post_date": "2026-11-13 10:51",
+     "views": 720,
+     "read_date": "2026-11-15",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1563,
+   "thumb": null
+  },
+  {
+   "v_id": "V-003",
+   "title": "《배달 중》 서울 언덕동네 창문들",
+   "title_full": "《배달 중》 서울 언덕동네 창문들",
+   "series": null,
+   "episode": null,
+   "tool": "Newtake",
+   "made_on": "Newtake · 60 s",
+   "first_post_date": "2026-09-11",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-004",
+     "url": "https://x.com/ramztd/status/2098084128503791892",
+     "post_date": "2026-09-11 01:20",
+     "views": 1400,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1400,
+   "thumb": null
+  },
+  {
+   "v_id": "V-125",
+   "title": "염력 vs 파장 실패작 4편 묶음",
+   "title_full": "염력 vs 파장 실패작 4편 묶음 (Domo CEP, \"AI 영상은 프롬프트 엔지니어링이 전부\" 글)",
+   "series": "염력 vs 파장",
+   "episode": null,
+   "tool": "Domo",
+   "made_on": "DomoAI",
+   "first_post_date": "2026-11-04",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-372",
+     "url": "https://x.com/ramztd/status/2117972764959408563",
+     "post_date": "2026-11-04 22:30",
+     "views": 1306,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1306,
+   "thumb": null
+  },
+  {
+   "v_id": "V-093",
+   "title": "불릿 도토리",
+   "title_full": "불릿 도토리 (람쥐썬더 영화 명장면 2편, 옥상 피하기)",
+   "series": "람쥐썬더 영화 명장면",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-10-29",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-286",
+     "url": "https://x.com/ramztd/status/2115666182091247721",
+     "post_date": "2026-10-29 13:44",
+     "views": 1211,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1211,
+   "thumb": null
+  },
+  {
+   "v_id": "V-166",
+   "title": "좀비가 된 나의 신랑 3편",
+   "title_full": "좀비가 된 나의 신랑 3편 (은발 주인공, 좀비 재난 멜로 36.3 s, 16:9)",
+   "series": "은발 주인공 재난 액션",
+   "episode": null,
+   "tool": "좀비",
+   "made_on": "Pollo · Seedance 2.5 · 480p · v3 main (30 s, 270 cr) 0-5.5 s + v4 (27 s, 243 cr) with its 12.97-14.97 s gate shot cut + memory clip (10 s, 90 cr) four flashes at the hand clasp, Real-ESRGAN to 1080p",
+   "first_post_date": "2026-11-14",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-612",
+     "url": "https://x.com/ramztd/status/2128864060947239160",
+     "post_date": "2026-12-04 23:48",
+     "views": 753,
+     "read_date": "2026-12-07",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-452",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7707845189020192008",
+     "post_date": "2026-11-14 11:15",
+     "views": 385,
+     "read_date": "2026-11-17",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1138,
+   "thumb": null
+  },
+  {
+   "v_id": "V-128",
+   "title": "1학년",
+   "title_full": "1학년 (소년만화 싸움 절정 3편, 구태하 vs 도건우, 율항공고 밤 실습동)",
+   "series": "소년만화 싸움 절정",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-11-06",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-401",
+     "url": "https://x.com/ramztd/status/2118647980765196558",
+     "post_date": "2026-11-06 19:13",
+     "views": 965,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-402",
+     "url": "https://www.threads.com/@ramg_td/post/DfZbgOzj1pJ",
+     "post_date": "2026-11-06 19:50",
+     "views": 49,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-403",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7705009858973601031",
+     "post_date": "2026-11-06 19:53",
+     "views": null,
+     "read_date": null,
+     "source": null
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-400",
+     "url": "https://www.facebook.com/reel/2359324924803873/",
+     "views": 596,
+     "read_date": "2026-11-08"
+    }
+   ],
+   "total_views": 1014,
+   "thumb": null
+  },
+  {
+   "v_id": "V-034",
+   "title": "고양이 구직기",
+   "title_full": "고양이 구직기 (ONE MINUTE IN, 뉴욕 74.5초)",
+   "series": null,
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Seedance 2.5 · 7 × 480p→2x upscale + 2 × 720p · edit 74.5 s · 1080×1920",
+   "first_post_date": "2026-10-14",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-115",
+     "url": "https://x.com/ramztd/status/2110205077457965449",
+     "post_date": "2026-10-14 12:04",
+     "views": 813,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-129",
+     "url": "https://www.threads.com/@ramg_td/post/DedYX6PFGwV",
+     "post_date": "2026-10-14 12:08",
+     "views": 186,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-130",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7696355295869586695",
+     "post_date": "2026-10-14 12:09",
+     "views": 4,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 1003,
+   "thumb": null
+  },
+  {
+   "v_id": "V-117",
+   "title": "여고 맞다이",
+   "title_full": "여고 맞다이 (소년만화 싸움 절정 2편, 하은 vs 지우, 밤 체육관)",
+   "series": "소년만화 싸움 절정",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-10-31",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-339",
+     "url": "https://x.com/ramztd/status/2116442448503398643",
+     "post_date": "2026-10-31 17:09",
+     "views": 747,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-344",
+     "url": "https://www.threads.com/@ramg_td/post/DfMaMi3msKR",
+     "post_date": "2026-11-01 18:28",
+     "views": 82,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-345",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7704150534395071796",
+     "post_date": "2026-11-04 12:18",
+     "views": 141,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 970,
+   "thumb": null
+  },
+  {
+   "v_id": "V-059",
+   "title": "퇴사할게여 ep1",
+   "title_full": "퇴사할게여 ep1 (유행 음원)",
+   "series": "퇴사할게여",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo",
+   "first_post_date": "2026-10-18",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-184",
+     "url": "https://x.com/ramztd/status/2111731200444268853",
+     "post_date": "2026-10-18 17:08",
+     "views": 732,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-185",
+     "url": "https://www.threads.com/@ramg_td/post/DeoWW76l99A",
+     "post_date": "2026-10-18 18:25",
+     "views": 33,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-187",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7697962042833046791",
+     "post_date": "2026-10-18 20:04",
+     "views": 139,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 904,
+   "thumb": null
+  },
+  {
+   "v_id": "V-109",
+   "title": "급식 줄 새치기",
+   "title_full": "급식 줄 새치기 (학교 참교육 1화 실사판)",
+   "series": "학교 참교육",
+   "episode": 1,
+   "tool": "Domo",
+   "made_on": "DomoAI · Seedance 2.5 · 480p · edited from 3 takes already made (v11, v10, ext2), 0 new credits; the 4 live-action takes cost 1,385 cr",
+   "first_post_date": "2026-11-03",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-367",
+     "url": "https://x.com/ramztd/status/2117433365683225055",
+     "post_date": "2026-11-03 10:35",
+     "views": 864,
+     "read_date": "2026-12-08",
+     "source": "cpp"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 864,
+   "thumb": null
+  },
+  {
+   "v_id": "V-077",
+   "title": "손오공 vs 홍길동",
+   "title_full": "손오공 vs 홍길동 (Cuddler 바이럴 1편)",
+   "series": "손오공 vs 홍길동",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler · Seedance 2.5 one take (v13)",
+   "first_post_date": "2026-10-21",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-226",
+     "url": "https://x.com/ramztd/status/2112737210026139861",
+     "post_date": "2026-10-21 11:46",
+     "views": 751,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-229",
+     "url": "https://www.threads.com/@ramg_td/post/Devfe8FjX4a",
+     "post_date": "2026-10-21 12:55",
+     "views": 102,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 853,
+   "thumb": null
+  },
+  {
+   "v_id": "V-013",
+   "title": "矛盾 창과 방패",
+   "title_full": "矛盾 창과 방패",
+   "series": null,
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo · 15 s · 17 shots",
+   "first_post_date": "2026-10-02",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-069",
+     "url": "https://x.com/ramztd/status/2105938685816721738",
+     "post_date": "2026-10-02 17:31",
+     "views": 665,
+     "read_date": "2026-10-13",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-119",
+     "url": "https://www.threads.com/@ramg_td/post/Dd_EFnDDt3x",
+     "post_date": "2026-10-02 17:33",
+     "views": 186,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 851,
+   "thumb": null
+  },
+  {
+   "v_id": "V-171",
+   "title": "막힌 고속도로 5편",
+   "title_full": "막힌 고속도로 5편 (은발 주인공, 좀비 재난 액션 26.7 s, 16:9)",
+   "series": "은발 주인공 재난 액션",
+   "episode": null,
+   "tool": "좀비",
+   "made_on": "Pollo · Seedance 2.5 · 480p · v5 take (30 s, 270 cr) 0-23.17 and 27.375-30.08 s, Real-ESRGAN to 1080p",
+   "first_post_date": "2026-11-18",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-618",
+     "url": "https://x.com/ramztd/status/2130262408728051827",
+     "post_date": "2026-12-08 20:25",
+     "views": null,
+     "read_date": null,
+     "source": null
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-454",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7709314081588546822",
+     "post_date": "2026-11-18 10:15",
+     "views": 746,
+     "read_date": "2026-11-21",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 746,
+   "thumb": null
+  },
+  {
+   "v_id": "V-115",
+   "title": "Evals 후기 Fable 5.1 vs Opus 5.5 도토리 게임 비교",
+   "title_full": "Evals 후기 Fable 5.1 vs Opus 5.5 도토리 게임 비교 (협찬 후기, 크레딧만)",
+   "series": "협찬·광고",
+   "episode": null,
+   "tool": "own",
+   "made_on": "Evals (model comparison run)",
+   "first_post_date": "2026-10-29",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-330",
+     "url": "https://x.com/ramztd/status/2115814247158694027",
+     "post_date": "2026-10-29",
+     "views": 719,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 719,
+   "thumb": null
+  },
+  {
+   "v_id": "V-183",
+   "title": "케비의 작은 가게 Kebi's Little Store",
+   "title_full": "케비의 작은 가게 Kebi's Little Store (스토리랜드 C-008 출품, 그림책 애니 39.7 s, 16:9)",
+   "series": "Pollo 공모전 출품",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo · Story Video agent (Fast, 768p) · three 15 s clips + narration, music, SFX stems (227 cr), CC re-edit to 1920x1080",
+   "first_post_date": "2026-11-15",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-527",
+     "url": "https://x.com/ramztd/status/2121801946919223674",
+     "post_date": "2026-11-15 12:06",
+     "views": 717,
+     "read_date": "2026-11-18",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 717,
+   "thumb": null
+  },
+  {
+   "v_id": "V-055",
+   "title": "육아는 피트스톱 1 수유 교대",
+   "title_full": "육아는 피트스톱 1 수유 교대",
+   "series": "육아 3D",
+   "episode": null,
+   "tool": "육아",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-11-06",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-390",
+     "url": "https://x.com/ramztd/status/2118557708261679396",
+     "post_date": "2026-11-06 13:14",
+     "views": 712,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 712,
+   "thumb": null
+  },
+  {
+   "v_id": "V-120",
+   "title": "조왕할머니",
+   "title_full": "조왕할머니 (Cuddler 할로윈 Creator Spotlight #02 출품작, 부엌 불에서 나온 할머니 vs 괴물들)",
+   "series": "조왕할머니",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-11-01",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-348",
+     "url": "https://x.com/ramztd/status/2116862877294612564",
+     "post_date": "2026-11-01 20:48",
+     "views": 704,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 704,
+   "thumb": null
+  },
+  {
+   "v_id": "V-060",
+   "title": "람쥐썬더 드림카 공개",
+   "title_full": "람쥐썬더 드림카 공개 (TWENTY-FOUR Recast, Make It Viral)",
+   "series": "람쥐썬더 Recast 바이럴",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo Recast 480p (101 cr, cmvcctz524bm2l5y57zd7taql, public ON) · source y0kun 15 s",
+   "first_post_date": "2026-10-19",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-200",
+     "url": "https://x.com/ramztd/status/2112029568546849170",
+     "post_date": "2026-10-19 12:54",
+     "views": 650,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-202",
+     "url": "https://www.threads.com/@ramg_td/post/DeqXZEhDASU",
+     "post_date": "2026-10-19",
+     "views": 36,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-203",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7698226852715891984",
+     "post_date": "2026-10-19 13:11",
+     "views": null,
+     "read_date": null,
+     "source": null
+    }
+   ],
+   "fb_page": null,
+   "total_views": 686,
+   "thumb": null
+  },
+  {
+   "v_id": "V-162",
+   "title": "부둣가 맞다이",
+   "title_full": "부둣가 맞다이 (소년만화 싸움 절정 5편, 율항 폐부두: 표강준 vs 도건우, 16:9 18.5 s)",
+   "series": "소년만화 싸움 절정",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler · Seedance 2.5 · 20 s one take",
+   "first_post_date": "2026-11-07",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-492",
+     "url": "https://x.com/ramztd/status/2119755775971405830",
+     "post_date": "2026-11-09 20:35",
+     "views": 493,
+     "read_date": "2026-11-17",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-426",
+     "url": "https://www.threads.com/@ramg_td/post/DfbKwzTlvAr",
+     "post_date": "2026-11-07 12:02",
+     "views": 182,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-425",
+     "url": "https://www.facebook.com/reel/2085928558955238/",
+     "views": 820,
+     "read_date": "2026-11-10"
+    }
+   ],
+   "total_views": 675,
+   "thumb": null
+  },
+  {
+   "v_id": "V-100",
+   "title": "뱃머리 비행",
+   "title_full": "뱃머리 비행 (람쥐썬더 영화 명장면 3편, 타이타닉 뱃머리)",
+   "series": "람쥐썬더 영화 명장면",
+   "episode": null,
+   "tool": "Cuddler",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-11-02",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-349",
+     "url": "https://x.com/ramztd/status/2117113686552871419",
+     "post_date": "2026-11-02 13:36",
+     "views": 400,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    },
+    {
+     "channel": "TH",
+     "post_id": "P-291",
+     "url": "https://www.threads.com/@ramg_td/post/DfOfD2wDpBY",
+     "post_date": "2026-11-02 13:50",
+     "views": 31,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 431,
+   "thumb": null
+  },
+  {
+   "v_id": "V-170",
+   "title": "지하철 탈출 4편",
+   "title_full": "지하철 탈출 4편 (은발 주인공, 좀비 재난 액션 27.6 s, 16:9)",
+   "series": "은발 주인공 재난 액션",
+   "episode": null,
+   "tool": "좀비",
+   "made_on": "Pollo · Seedance 2.5 · 480p · v1 take (30 s, 270 cr) 2.8-18.4 s with red shirt stains desaturated and the dark tunnel stretch lifted + v3 open (4 s, 36 cr) 0-0.9 and 2.25-4.0 s + v3 end (12 s, 108 cr) 0-5.3 and 6.27-11.6 s, Real-ESRGAN to 1080p",
+   "first_post_date": "2026-11-16",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-615",
+     "url": "https://x.com/ramztd/status/2129884708947550487",
+     "post_date": "2026-12-07 19:24",
+     "views": null,
+     "read_date": null,
+     "source": null
+    },
+    {
+     "channel": "TT",
+     "post_id": "P-453",
+     "url": "https://www.tiktok.com/@ramgtd_/video/7708567579731725576",
+     "post_date": "2026-11-16 09:59",
+     "views": 315,
+     "read_date": "2026-11-18",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 315,
+   "thumb": null
+  },
+  {
+   "v_id": "V-061",
+   "title": "람쥐썬더 싱글레이디스",
+   "title_full": "람쥐썬더 싱글레이디스 (Single Ladies Recast)",
+   "series": "람쥐썬더 Recast 바이럴",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo Recast 480p (140 cr, cmvcgbt9e4ly414hxml1dk1y6, public ON) · source beridzelenee 20.6 s",
+   "first_post_date": "2026-10-23",
+   "posts": [
+    {
+     "channel": "TH",
+     "post_id": "P-236",
+     "url": "https://www.threads.com/@ramg_td/post/De0aHcLicaN",
+     "post_date": "2026-10-23 10:47",
+     "views": 58,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 58,
+   "thumb": null
+  },
+  {
+   "v_id": "V-228",
+   "title": "열혈 합체 로봇 1화",
+   "title_full": "열혈 합체 로봇 1화",
+   "series": "열혈 합체 로봇",
+   "episode": 1,
+   "tool": "Cuddler",
+   "made_on": "Cuddler",
+   "first_post_date": "2026-11-30",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-707",
+     "url": "https://x.com/ramztd/status/2127072472260571404",
+     "post_date": "2026-11-30 01:09",
+     "views": 43,
+     "read_date": "2026-11-30",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 43,
+   "thumb": null
+  },
+  {
+   "v_id": "V-075",
+   "title": "앤트로픽 한국 책 41만 권",
+   "title_full": "앤트로픽 한국 책 41만 권 (AI 소식 카드뉴스 8장, @ramg_td)",
+   "series": "람쥐썬더 정보 릴스·카드뉴스",
+   "episode": null,
+   "tool": "own",
+   "made_on": "branding card-news",
+   "first_post_date": "2026-10-20",
+   "posts": [
+    {
+     "channel": "TH",
+     "post_id": "P-218",
+     "url": "https://www.threads.com/@ramg_td/post/DesxxzLEqEP",
+     "post_date": "2026-10-20 11:37",
+     "views": 31,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 31,
+   "thumb": null
+  },
+  {
+   "v_id": "V-122",
+   "title": "영상에 넣는 무료 소스 4곳",
+   "title_full": "영상에 넣는 무료 소스 4곳 (정보 릴스 + 함정 2곳, @ramg_td)",
+   "series": "람쥐썬더 정보 릴스·카드뉴스",
+   "episode": null,
+   "tool": "own",
+   "made_on": "branding reel-info",
+   "first_post_date": "2026-11-02",
+   "posts": [
+    {
+     "channel": "TH",
+     "post_id": "P-366",
+     "url": "https://www.threads.com/@ramg_td/post/DfO5_gGGvI5",
+     "post_date": "2026-11-02 17:44",
+     "views": 26,
+     "read_date": "2026-11-08",
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 26,
+   "thumb": null
+  },
+  {
+   "v_id": "V-113",
+   "title": "올해의 칼퇴상",
+   "title_full": "올해의 칼퇴상 (Pollo 유료 협업 #6 Kling 4.0, pollo-kling-6)",
+   "series": "Pollo 유료 협업",
+   "episode": null,
+   "tool": "Pollo",
+   "made_on": "Pollo · Kling 4.0 · 720p 16:9 (30 s take + one 5 s insert)",
+   "first_post_date": "2026-10-30",
+   "posts": [
+    {
+     "channel": "X",
+     "post_id": "P-324",
+     "url": "https://x.com/ramztd/status/2116063661697683764",
+     "post_date": "2026-10-30 16:04",
+     "views": 17,
+     "read_date": null,
+     "source": "ledger"
+    }
+   ],
+   "fb_page": null,
+   "total_views": 17,
+   "thumb": null
+  },
+  {
+   "v_id": "V-250",
+   "title": "염력소녀참교육 23화 주워손으로",
+   "title_full": "염력소녀참교육 23화 주워손으로 (염력 소녀 실사 참교육 23화 「주워.」, 31초, 가로 16:9)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 23,
+   "tool": "Domo",
+   "made_on": "Domo",
+   "first_post_date": "2026-12-07",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-767",
+     "url": "https://www.instagram.com/reel/DgoZTEOS9U4/",
+     "post_date": "2026-12-07 11:49",
+     "views": null,
+     "read_date": null,
+     "source": null
+    },
+    {
+     "channel": "X",
+     "post_id": "P-775",
+     "url": "https://x.com/ramztd/status/2130159977587511761",
+     "post_date": "2026-12-08 13:38",
+     "views": null,
+     "read_date": null,
+     "source": null
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-766",
+     "url": "https://www.facebook.com/reel/1708538770684713",
+     "views": null,
+     "read_date": null
+    }
+   ],
+   "total_views": 0,
+   "thumb": null
+  },
+  {
+   "v_id": "V-252",
+   "title": "수호천사 7화 「고양이의 밤」",
+   "title_full": "수호천사 7화 「고양이의 밤」 (Dreamina 실사 판타지, 대사 없음, 가로 33.5 s, 세로판 있음)",
+   "series": "수호천사",
+   "episode": 7,
+   "tool": "Dreamina",
+   "made_on": "Dreamina · Seedance 2.5 · 480p · the one-take o1 (30 s, no cuts) night-graded, then the morning 2.9 s of clip g4 (CREDIT-LEDGER I-255), cut as edit/tight_v1.mp4 and finished with edit/first_cut_v1.json; music 「Bell Glow」 (Dreamina web AI 음악, MiniMax Music 3.0, 35) in two entries; edit first_cut at 24 fps, no lines, Real-ESRGAN to 1920x1080, -14 LUFS, 1-frame ChatGPT poster cover on the X/Threads file, 9:16 version without a cover; 1,293 credits (test t1 136, clips g1-g4 612 kept as the fallback with the morning used, one-take o1 510, music 35)",
+   "first_post_date": "2026-12-07",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-770",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgpV9VkJiQj/",
+     "post_date": "2026-12-07 20:39",
+     "views": null,
+     "read_date": null,
+     "source": null
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-771",
+     "url": "https://www.facebook.com/reel/2267238150864548",
+     "views": null,
+     "read_date": null
+    }
+   ],
+   "total_views": 0,
+   "thumb": null
+  },
+  {
+   "v_id": "V-253",
+   "title": "오해받는 괴물 1화",
+   "title_full": "오해받는 괴물 1화",
+   "series": "오해받는 괴물",
+   "episode": 1,
+   "tool": "Pollo",
+   "made_on": "Pollo",
+   "first_post_date": "2026-12-08",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-772",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgrBslsN_VE/",
+     "post_date": "2026-12-08 12:21",
+     "views": null,
+     "read_date": null,
+     "source": null
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-773",
+     "url": "https://www.facebook.com/reel/1658926592363067",
+     "views": null,
+     "read_date": null
+    }
+   ],
+   "total_views": 0,
+   "thumb": null
+  },
+  {
+   "v_id": "V-254",
+   "title": "염력소녀참교육 24화 이것도걸리잖아",
+   "title_full": "염력소녀참교육 24화 이것도걸리잖아 (염력 소녀 실사 참교육 24화 「이것도 걸리잖아.」, 32초, 가로 16:9, 세로판 있음)",
+   "series": "염력 소녀 실사 참교육",
+   "episode": 24,
+   "tool": "Domo",
+   "made_on": "Domo",
+   "first_post_date": "2026-12-08",
+   "posts": [
+    {
+     "channel": "RZ-IG",
+     "post_id": "P-776",
+     "url": "https://www.instagram.com/ramz_td.ai/reel/DgrSJFCsFgW/",
+     "post_date": "2026-12-08 14:45",
+     "views": null,
+     "read_date": null,
+     "source": null
+    }
+   ],
+   "fb_page": [
+    {
+     "post_id": "P-777",
+     "url": "https://www.facebook.com/reel/2179878039297392",
+     "views": null,
+     "read_date": null
+    }
+   ],
+   "total_views": 0,
+   "thumb": null
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>C 시리즈별 선반</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#1c1917}
+a{color:#fbbf24;text-decoration:none}a:hover{color:#fcd34d}
+h1,h2,h3,.num{font-family:Inter,'Noto Sans KR',sans-serif}
+</style>
+</helmet>
+<div style="background: #1c1917; color: #fafaf9; font-family: 'Noto Sans KR', sans-serif; min-height: 100%;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 80px; display: flex; flex-direction: column; gap: 40px;">
+
+<header style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; padding-bottom: 28px; border-bottom: 1px solid #44403c;">
+<div style="max-width: 640px;">
+<h1 style="margin: 0; font-size: 40px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2;">람쥐썬더의 AI 숏드라마</h1>
+<p style="margin: 12px 0 0; font-size: 17px; line-height: 1.7; color: #d6d3d1;">한 번 보고 끝나는 영상이 아니라, 다음 화를 기다리게 하는 시리즈를 만듭니다. 염력 소녀 한 시리즈가 24편, 513만 회.</p>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+<p style="margin: 0; font-size: 14px; color: #a8a29e;">인스타그램 · 유튜브 · X · 스레드 · 틱톡 누적 <span class="num" style="color: #fafaf9; font-weight: 700;">688만</span></p>
+<nav aria-label="문의" style="display: flex; gap: 10px;">
+<a href="#kit" style="padding: 11px 18px; border: 1px solid #44403c; border-radius: 999px; color: #fafaf9; font-size: 15px;">미디어킷</a>
+<a href="#contact" style="padding: 11px 18px; border-radius: 999px; background: #fbbf24; color: #1c1917; font-size: 15px; font-weight: 700;">광고 문의</a>
+</nav>
+</div>
+</header>
+
+<sc-for list="{{shelves}}" as="s" hint-placeholder-count="4">
+<section style="display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 14px;">
+<h2 style="margin: 0; font-size: 26px; font-weight: 700;">{{s.name}}</h2>
+<span style="font-size: 14px; color: #a8a29e;">{{s.meta}}</span>
+</div>
+<p style="margin: 0; display: flex; align-items: baseline; gap: 8px;"><span class="num" style="font-size: 28px; font-weight: 700;">{{s.total}}</span><span style="font-size: 14px; color: #a8a29e;">시리즈 누적</span></p>
+</div>
+<p style="margin: -8px 0 0; font-size: 15px; color: #d6d3d1;">{{s.pitch}}</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px;">
+<sc-for list="{{s.eps}}" as="e" hint-placeholder-count="5">
+<article style="display: flex; flex-direction: column; gap: 8px;">
+<div style="aspect-ratio: 16 / 9; background: #000; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+<sc-if value="{{e.img}}" hint-placeholder-val="{{ true }}">
+<img src="{{e.img}}" alt="{{e.title}} 장면" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+</sc-if>
+<sc-if value="{{e.noImg}}" hint-placeholder-val="{{ false }}">
+<span style="font-size: 14px; color: #a8a29e;">{{e.ep}}</span>
+</sc-if>
+</div>
+<h3 style="margin: 0; font-size: 15px; font-weight: 600; line-height: 1.4;">{{e.ep}} · {{e.title}}</h3>
+<span class="num" style="font-size: 15px; color: #d6d3d1;">{{e.views}}</span>
+</article>
+</sc-for>
+</div>
+</section>
+</sc-for>
+
+<p style="margin: 0; font-size: 13px; color: #a8a29e;">2026년 12월 9일 기준. 일부 숫자는 게시 48시간 값이라 실제보다 작아요.</p>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+renderVals() {
+const b = (id) => '/_blob/' + id;
+const E = (ep, title, views, id) => ({ ep, title, views, img: id ? b(id) : '', noImg: !id });
+return {
+shelves: [
+{ name: '염력 소녀 실사 참교육', meta: 'DomoAI · 24편', total: '513.5만', pitch: '갑질하는 사람을 염력으로 혼내 주는 소녀. 영화관, 지하철, 시장, 미용실까지.', eps: [
+E('5화', '영화관 민폐', '257.4만', 'fc0a8f9cbdb381e7abd7075c3de204e1'),
+E('6화', '시장 할머니 좌판', '47.3만', '8f804f1fc30b4887dff832972d2564f3'),
+E('4화', '지하철 쩍벌', '41.1만', '3d9da7bebe93d2bf6a1a26713899e5dd'),
+E('7화', '빗속 배달 갑질', '18.4만', 'b68368835acb278123021b585dda78ec'),
+E('16화', '커피를 부은 대가', '17.4만', '1cefbf91cc38a3b6f9dadd2d5c7d0a6d')] },
+{ name: '국밥집 알바', meta: 'Newtake · 8편', total: '86.0만', pitch: '국밥집 알바생에게 숨겨진 정체. 유튜브 숏츠에서 두 편이 25만 회를 넘었어요.', eps: [
+E('2화', '국밥값 다시 만든 판', '38.4만', 'b381a6e8a2922d48caa6b102c7370d95'),
+E('7화', '회장님, 돌아가세요', '26.2만', 'c4964f5d2693ed0784e3ccfaaf56c69f'),
+E('5화', '벌레', '10.7만', 'ac6d550bb74e14cc5df624aab9ba2f33')] },
+{ name: '저승사자 전학생', meta: 'Cuddler · 3편', total: '32.0만', pitch: '저승사자가 고등학교에 전학을 왔다.', eps: [
+E('1화', '저승사자 전학생', '14.4만', '9d7ffe91be9c45034917f3b66a87bfbf'),
+E('2화', '자리 배정', '13.7만', '5292af03ef4b542d6797192b6f2e057d')] },
+{ name: '수호천사', meta: 'Dreamina · 7편', total: '11.0만', pitch: '위험한 순간마다 나타나는 수호천사.', eps: [
+E('6화', '텅 빈 해변', '3.3만', '')] }
+]
+};
+}
+}
+</script>
+</body>
+</html>

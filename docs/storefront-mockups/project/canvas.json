@@ -1,0 +1,17 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-12-09T03:40:00Z"},
+  "title": "람쥐썬더 영상 포트폴리오 시안",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1440, "h": 1720, "title": "A 숫자 먼저 — 채널 숫자 띠 + 인기순 작품", "expand": "fill"},
+    "Channels.dc.html": {"x": 1520, "y": 0, "w": 1440, "h": 1500, "title": "B 채널별 탭 — 고른 채널의 숫자와 작품", "expand": "fill", "is_interactive": true},
+    "Series.dc.html": {"x": 3040, "y": 0, "w": 1440, "h": 1700, "title": "C 시리즈별 선반 — 시리즈마다 한 줄", "expand": "fill"}
+  },
+  "order": ["Main.dc.html", "Channels.dc.html", "Series.dc.html"],
+  "notes": {
+    "src": {"x": 0, "y": -260, "w": 520, "text": "숫자: 게시 원장 + Domo 조회수 표 + 유튜브(12-09 yt-dlp). 인스타는 대부분 12-01, 일부 48시간 값이라 실제보다 작음. SNS 칸 갱신 뒤 다시 채움.", "size": "s", "fill": "orange"}
+  },
+  "designSystems": []
+}

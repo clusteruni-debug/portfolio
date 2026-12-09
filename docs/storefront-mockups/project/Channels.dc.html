@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>B 채널별 탭</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#1c1917}
+a{color:#fbbf24;text-decoration:none}a:hover{color:#fcd34d}
+h1,h2,h3,.num{font-family:Inter,'Noto Sans KR',sans-serif}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="background: #1c1917; color: #fafaf9; font-family: 'Noto Sans KR', sans-serif; min-height: 100%;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 80px; display: flex; flex-direction: column; gap: 32px;">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
+<div>
+<h1 style="margin: 0; font-size: 28px; font-weight: 700;">람쥐썬더</h1>
+<p style="margin: 4px 0 0; font-size: 15px; color: #a8a29e;">AI 숏드라마 크리에이터 · 다섯 채널 누적 688만 회 · 작품 128편</p>
+</div>
+<nav aria-label="문의" style="display: flex; gap: 10px;">
+<a href="#kit" style="padding: 11px 18px; border: 1px solid #44403c; border-radius: 999px; color: #fafaf9; font-size: 15px;">미디어킷</a>
+<a href="#contact" style="padding: 11px 18px; border-radius: 999px; background: #fbbf24; color: #1c1917; font-size: 15px; font-weight: 700;">광고 문의</a>
+</nav>
+</header>
+
+<div role="tablist" aria-label="채널" style="display: flex; flex-wrap: wrap; gap: 8px; padding: 6px; background: #292524; border: 1px solid #44403c; border-radius: 16px;">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="5">
+<sc-if value="{{t.sel}}" hint-placeholder-val="{{ false }}">
+<button type="button" role="tab" aria-selected="true" onClick="{{t.pick}}" style="padding: 12px 20px; border: 0; border-radius: 12px; background: #fafaf9; color: #1c1917; font-size: 16px; font-weight: 700;">{{t.name}} <span style="font-size: 13px;">{{t.views}}</span></button>
+</sc-if>
+<sc-if value="{{t.unsel}}" hint-placeholder-val="{{ true }}">
+<button type="button" role="tab" aria-selected="false" onClick="{{t.pick}}" style="padding: 12px 20px; border: 0; border-radius: 12px; background: transparent; color: #d6d3d1; font-size: 16px;">{{t.name}} <span style="font-size: 13px; color: #a8a29e;">{{t.views}}</span></button>
+</sc-if>
+</sc-for>
+</div>
+
+<section aria-label="고른 채널" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+<div style="padding: 24px; background: #292524; border: 1px solid #44403c; border-radius: 14px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 14px; color: #a8a29e;">{{ch.handle}}</span>
+<span style="font-size: 22px; font-weight: 700;">{{ch.name}}</span>
+<a href="#open" style="font-size: 14px; margin-top: 6px;">채널 열기 ↗</a>
+</div>
+<div style="padding: 24px; background: #292524; border: 1px solid #44403c; border-radius: 14px;">
+<p style="margin: 0 0 8px; font-size: 14px; color: #a8a29e;">누적 조회수</p>
+<p class="num" style="margin: 0; font-size: 44px; font-weight: 700; line-height: 1;">{{ch.views}}</p>
+</div>
+<div style="padding: 24px; background: #292524; border: 1px solid #44403c; border-radius: 14px;">
+<p style="margin: 0 0 8px; font-size: 14px; color: #a8a29e;">{{ch.followLabel}}</p>
+<p class="num" style="margin: 0; font-size: 44px; font-weight: 700; line-height: 1;">{{ch.followers}}</p>
+</div>
+<div style="padding: 24px; background: #292524; border: 1px solid #44403c; border-radius: 14px;">
+<p style="margin: 0 0 8px; font-size: 14px; color: #a8a29e;">게시한 작품</p>
+<p class="num" style="margin: 0; font-size: 44px; font-weight: 700; line-height: 1;">{{ch.posts}}</p>
+</div>
+</section>
+
+<h2 style="margin: 8px 0 -12px; font-size: 22px; font-weight: 600;">{{ch.name}}에서 많이 본 작품</h2>
+
+<section aria-label="작품" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 32px 24px;">
+<sc-for list="{{ch.works}}" as="w" hint-placeholder-count="6">
+<article style="display: flex; flex-direction: column; gap: 10px;">
+<div style="aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center;">
+<sc-if value="{{w.img}}" hint-placeholder-val="{{ true }}">
+<img src="{{w.img}}" alt="{{w.title}} 장면" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+</sc-if>
+<sc-if value="{{w.noImg}}" hint-placeholder-val="{{ false }}">
+<span style="font-size: 14px; color: #a8a29e;">장면 준비 중</span>
+</sc-if>
+</div>
+<span style="font-size: 13px; color: #fbbf24;">{{w.series}}</span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600; line-height: 1.4;">{{w.title}}</h3>
+<p style="margin: 0; display: flex; align-items: baseline; gap: 8px;"><span class="num" style="font-size: 22px; font-weight: 700;">{{w.views}}</span><span style="font-size: 13px; color: #a8a29e;">이 채널 조회수</span></p>
+</article>
+</sc-for>
+</section>
+
+<p style="margin: 0; font-size: 13px; color: #a8a29e;">2026년 12월 9일 기준. 일부 숫자는 게시 48시간 값이라 실제보다 작아요.</p>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { pick: 0 }; }
+renderVals() {
+const b = (id) => '/_blob/' + id;
+const W = (series, title, views, id) => ({ series, title, views, img: id ? b(id) : '', noImg: !id });
+const chans = [
+{ name: '인스타그램', handle: '@ramz_td.ai', views: '541.5만', followLabel: '팔로워', followers: '확인 중', posts: '52편', works: [
+W('염력 소녀 실사 참교육 5화', '영화관 민폐', '256.6만', 'fc0a8f9cbdb381e7abd7075c3de204e1'),
+W('염력 소녀 실사 참교육 4화', '지하철 쩍벌', '40.3만', '3d9da7bebe93d2bf6a1a26713899e5dd'),
+W('염력 소녀 실사 참교육 6화', '시장 할머니 좌판', '36.5만', '8f804f1fc30b4887dff832972d2564f3'),
+W('염력 소녀 실사 참교육 7화', '빗속 배달 갑질', '18.0만', 'b68368835acb278123021b585dda78ec'),
+W('염력 소녀 실사 참교육 9화', '미용실 갑질', '16.2만', 'edfed91ab3408bf0ce804571c24391e4'),
+W('염력 소녀 실사 참교육 3화', '고깃집 갑질', '15.9만', 'cc37b15aea6a61e19e8e87296e09ada3')] },
+{ name: '유튜브', handle: '@ramz_ai_short', views: '71.1만', followLabel: '구독자', followers: '2,470', posts: '26편', works: [
+W('국밥집 알바 2화', '국밥값 다시 만든 판', '37.1만', 'b381a6e8a2922d48caa6b102c7370d95'),
+W('국밥집 알바 7화', '회장님, 돌아가세요', '25.1만', 'c4964f5d2693ed0784e3ccfaaf56c69f'),
+W('단편', '해결사, 정리했습니다', '2.6만', ''),
+W('단편', '알바생의 정체', '2.0만', ''),
+W('국밥집 알바 5화', '벌레', '4,400', 'ac6d550bb74e14cc5df624aab9ba2f33'),
+W('단편', '퇴근길', '3,756', '')] },
+{ name: 'X', handle: '@ramztd', views: '42.9만', followLabel: '팔로워', followers: '8,078', posts: '110편', works: [
+W('염력 소녀 실사 참교육 16화', '커피를 부은 대가', '10.6만', '1cefbf91cc38a3b6f9dadd2d5c7d0a6d'),
+W('염력 소녀 실사 참교육 21화', '빨리 좀 해요', '4.4만', ''),
+W('뉴테이크 김치 막장', '김치싸대기 대신 맞기', '2.5만', ''),
+W('초능력 남매 2화', '한강 치킨', '2.1만', ''),
+W('단편', '퇴근길 픽업', '1.5만', ''),
+W('협업', '배달의민족 홍보 영상', '1.2만', '')] },
+{ name: '스레드', handle: '@ramg_td', views: '27.6만', followLabel: '팔로워', followers: '확인 중', posts: '70편', works: [
+W('염력 소녀 실사 참교육 6화', '시장 할머니 좌판', '10.4만', '8f804f1fc30b4887dff832972d2564f3'),
+W('염력 소녀 실사 참교육 14화', '해변 슈퍼카', '4.3만', ''),
+W('염력 소녀 실사 참교육 2화', '카페 갑질', '3.4만', ''),
+W('단편', '해결사, 정리했습니다', '3.3만', ''),
+W('국밥집 알바 2화', '국밥값 다시 만든 판', '1.1만', 'b381a6e8a2922d48caa6b102c7370d95'),
+W('국밥집 알바 7화', '회장님, 돌아가세요', '1.1만', 'c4964f5d2693ed0784e3ccfaaf56c69f')] },
+{ name: '틱톡', handle: 'ramgtd_', views: '5.2만', followLabel: '팔로워', followers: '확인 중', posts: '47편', works: [
+W('국밥집 알바 5화', '벌레', '1.3만', 'ac6d550bb74e14cc5df624aab9ba2f33'),
+W('염력 소녀 실사 참교육 11화', '찜질방 자리 뺏기', '7,921', 'e788e9444e9171a2e44e19f92c448fa2'),
+W('염력 소녀 실사 참교육 9화', '미용실 갑질', '4,947', 'edfed91ab3408bf0ce804571c24391e4'),
+W('염력 소녀 실사 참교육 5화', '영화관 민폐', '4,279', 'fc0a8f9cbdb381e7abd7075c3de204e1'),
+W('염력 소녀 실사 참교육 14화', '해변 슈퍼카', '1,890', ''),
+W('뉴테이크 김치 막장', '돈봉투 대신 맞기', '1,700', '')] }
+];
+const i = this.state.pick;
+return {
+ch: chans[i],
+tabs: chans.map((c, k) => ({ name: c.name, views: c.views, sel: k === i, unsel: k !== i, pick: () => this.setState({ pick: k }) }))
+};
+}
+}
+</script>
+</body>
+</html>
