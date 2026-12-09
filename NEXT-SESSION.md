@@ -35,11 +35,12 @@ Saved copy (scratch, may be cleared): `C:\Temp\claude\s\454631524509\scratchpad\
   video, ledger State, read date). Build the mock-up from that table, not from the 12-01 reads.
 - Built (user 2026-12-09: "합친안으로 가서 사이트 만들어줘" = mock-up A as the first screen, channel cards
   open B, the 시리즈 tab is C): `/studio`, `/studio/[channel]`, `/studio/series`, commit 4cded48,
-  NOT pushed (push = production deploy; waits for the user's OK). Data `src/data/studio-works.json`
+  pushed 2026-12-09 on the user's OK ("실제 사이트에 올려봐"); live at
+  https://portfolio-chi-kohl-50.vercel.app/studio (all five channel pages and /studio/series 200, /studio/nope 404). Data `src/data/studio-works.json`
   rebuilt by `scripts/build-studio-data.py` from `docs/storefront-mockups/data/works.json`; 16 thumbs.
   Verified locally: tsc 0, build 0, Playwright 200s, 390 px no overflow, 0 console errors, screens in
   `docs/storefront-mockups/screens/`. Hidden until content exists: 광고 작업, 미디어킷 tabs. 광고 문의 =
-  x.com/ramztd (`CONTACT_URL`) until the user names a mail. Open: series page lists all 34 series with
+  mailto clusteruni@gmail.com (user: "문의메일응 clusteruni@gmail.com"; `CONTACT_EMAIL`, commit 5bd7df6). Open: series page lists all 34 series with
   2+ videos (incl. info reels, 협찬·광고, Pollo 유료 협업); more thumbnails; daily data refresh.
 - Proposed, not yet OKed: same repo, a separate brand screen (e.g. `/studio`) with its own header,
   optional own domain; numbers by widening `projects/ai-video-hustle/scripts/cep_views.py` into a
