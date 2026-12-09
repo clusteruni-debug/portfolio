@@ -17,9 +17,9 @@ export default function StudioHeader({ isHome = false }: { isHome?: boolean }) {
       </div>
       <nav aria-label="문의" className="flex gap-2.5">
         {/* 미디어킷 button returns when the kit has content. */}
-        <a href={CONTACT_URL} target="_blank" rel="noopener noreferrer"
+        <a href={CONTACT_URL}
           className="inline-flex min-h-11 items-center rounded-full bg-[var(--color-accent)] px-5 text-[15px] font-bold text-[var(--color-background)] transition-colors hover:bg-[var(--color-foreground)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus-ring)]">
-          광고 문의<span className="sr-only"> (X 프로필, 새 창)</span>
+          광고 문의<span className="sr-only"> (메일 쓰기)</span>
         </a>
       </nav>
     </header>

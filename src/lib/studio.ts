@@ -31,8 +31,9 @@ interface StudioData { generated: string; channels: Record<ChannelCode, RawChann
 
 const data = raw as unknown as StudioData
 
-/** Where 광고 문의 points for now; change here only. */
-export const CONTACT_URL = 'https://x.com/ramztd'
+/** 광고 문의 mail (user 2026-12-09: "문의메일응 clusteruni@gmail.com"); change here only. */
+export const CONTACT_EMAIL = 'clusteruni@gmail.com'
+export const CONTACT_URL = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('[광고 문의] 람쥐썬더 협업 제안')}`
 
 export const STUDIO_NAME = '람쥐썬더'
 export const STUDIO_TAGLINE = 'AI 숏드라마를 만드는 크리에이터'
