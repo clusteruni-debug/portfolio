@@ -33,6 +33,14 @@ Saved copy (scratch, may be cleared): `C:\Temp\claude\s\454631524509\scratchpad\
   numbers-refresh): Instagram reads stopped at 12-01, Threads at 11-19/20; the user asked SNS to refresh
   the five channels and keep a per-account status table (followers, posts, total and 30-day views, top
   video, ledger State, read date). Build the mock-up from that table, not from the 12-01 reads.
+- Built (user 2026-12-09: "합친안으로 가서 사이트 만들어줘" = mock-up A as the first screen, channel cards
+  open B, the 시리즈 tab is C): `/studio`, `/studio/[channel]`, `/studio/series`, commit 4cded48,
+  NOT pushed (push = production deploy; waits for the user's OK). Data `src/data/studio-works.json`
+  rebuilt by `scripts/build-studio-data.py` from `docs/storefront-mockups/data/works.json`; 16 thumbs.
+  Verified locally: tsc 0, build 0, Playwright 200s, 390 px no overflow, 0 console errors, screens in
+  `docs/storefront-mockups/screens/`. Hidden until content exists: 광고 작업, 미디어킷 tabs. 광고 문의 =
+  x.com/ramztd (`CONTACT_URL`) until the user names a mail. Open: series page lists all 34 series with
+  2+ videos (incl. info reels, 협찬·광고, Pollo 유료 협업); more thumbnails; daily data refresh.
 - Proposed, not yet OKed: same repo, a separate brand screen (e.g. `/studio`) with its own header,
   optional own domain; numbers by widening `projects/ai-video-hustle/scripts/cep_views.py` into a
   daily feed (needs the user's OK for a new scheduled task); playback via official embeds, not CDN
